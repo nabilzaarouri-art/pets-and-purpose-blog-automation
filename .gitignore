@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+automation_run.log
+
+# Caches & Agent internal states
+.pytest_cache/
+.agents/
+.throttle_state.json
+
+# Raw scrapers cache (large files)
+data/raw/

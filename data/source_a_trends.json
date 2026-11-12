@@ -1,0 +1,2046 @@
+{
+  "source": "Source A: Google Trends Trending Now (geo=US)",
+  "query_or_category": "Trending Searches / US National",
+  "timeframe": "realtime_daily",
+  "timestamp_utc": "2026-11-10T10:25:05.236187+00:00",
+  "status": "success_with_autocomplete_fallback",
+  "direct_trending_now": {
+    "total_searches_monitored": 484,
+    "pet_related_items_found": 0,
+    "items": [],
+    "sample_general_trends": [
+      {
+        "query": "rochelle fleming",
+        "title": "rochelle fleming",
+        "approx_traffic": 200000,
+        "growth_delta": 1000,
+        "trend_direction": "rising",
+        "related_queries": [
+          "rochelle fleming"
+        ],
+        "category_ids": [
+          4
+        ],
+        "first_seen_timestamp": 1794237000
+      },
+      {
+        "query": "bills",
+        "title": "bills",
+        "approx_traffic": 1000000,
+        "growth_delta": 1000,
+        "trend_direction": "rising",
+        "related_queries": [
+          "bills",
+          "vikings",
+          "buffalo bills",
+          "vikings game",
+          "minnesota vikings",
+          "vikings vs bills",
+          "bills game",
+          "bills vikings",
+          "buffalo bills vs minnesota vikings",
+          "bills score",
+          "keleki latu",
+          "mn vikings",
+          "vikings bills",
+          "vikings score",
+          "trade deadline nfl",
+          "bills schedule",
+          "james cook",
+          "buffalo bills score",
+          "vikings standings",
+          "buffalo bills game",
+          "buffalo bills schedule",
+          "josh allen",
+          "mnf tonight score",
+          "vikings football",
+          "minnesota vikings vs buffalo bills",
+          "did the bills win",
+          "who won the bills game",
+          "vikings game today",
+          "viking score",
+          "vikings bills game",
+          "brian flores",
+          "bills vs vikings where to watch",
+          "bills game today",
+          "kevin o'connell",
+          "mn vikings score",
+          "nfl standings",
+          "vikings quarterback",
+          "bills vikings score",
+          "minnesota vikings vs buffalo bills match player stats",
+          "joe brady",
+          "mnf tonight",
+          "bills schedule 2026",
+          "bills vs vikings score",
+          "who won monday night football",
+          "wentz",
+          "bills - vikings",
+          "bills game score",
+          "bill",
+          "bills game tonight",
+          "bills vs",
+          "minnesota vikings qb",
+          "viking game",
+          "buffalo bills vs minnesota vikings stats",
+          "vikings qbs",
+          "vikings record",
+          "vikings bills score",
+          "viking vs bills",
+          "vikings coach",
+          "vikings score today",
+          "tyler bass",
+          "bills football",
+          "where to watch bills game",
+          "vilings",
+          "vikings vs",
+          "viking qb",
+          "vikings head coach",
+          "monday night football tonight",
+          "who did the bills lose to",
+          "where to watch bills game tonight",
+          "vikings backup qb",
+          "bills vikings game",
+          "nfl trade deadline vikings",
+          "who did the vikings lose to",
+          "minnesota vikings quarterback",
+          "wentz vikings",
+          "minnesota vikings vs buffalo bills stats",
+          "buffalo bills game today",
+          "where to watch monday night football",
+          "bills score today",
+          "cashman vikings",
+          "vikings game tonight",
+          "vikings quarterbacks",
+          "where to watch vikings game today",
+          "what channel is the vikings game on",
+          "vikings 3rd string qb",
+          "vikings defense ranking",
+          "latu nfl",
+          "bills standings",
+          "where can i watch the bills game today",
+          "where to watch bills vs vikings",
+          "vikings vs bills predictions",
+          "what channel is the bills game on",
+          "what channel is the bills game on tonight",
+          "vikings defensive coordinator",
+          "how to watch bills game tonight",
+          "vikings stadium",
+          "myles price",
+          "where to watch the bills game",
+          "score of the vikings game",
+          "where to watch minnesota vikings vs buffalo bills",
+          "monday",
+          "nfl standings today",
+          "bills v vikings",
+          "what time is monday night football",
+          "bills vikings predictions",
+          "vikings game score",
+          "buffalo bills schedule 2026",
+          "vikings gm",
+          "where can i watch the bills game",
+          "how to watch mnf",
+          "what time does monday night football start",
+          "viking quarterback",
+          "how to watch the bills game tonight",
+          "best defense in nfl",
+          "where to watch vikings game",
+          "bills and vikings",
+          "bills.",
+          "vikings news",
+          "vikings third string qb",
+          "bills game where to watch",
+          "minnesota vikings stadium",
+          "bills game streaming"
+        ],
+        "category_ids": [
+          17
+        ],
+        "first_seen_timestamp": 1794270600
+      },
+      {
+        "query": "james gunn",
+        "title": "james gunn",
+        "approx_traffic": 200000,
+        "growth_delta": 1000,
+        "trend_direction": "rising",
+        "related_queries": [
+          "james gunn",
+          "jeremy latcham",
+          "james gunn fired",
+          "dcu",
+          "dc studios",
+          "david ellison",
+          "adria arjona",
+          "supergirl",
+          "james gunn dcu",
+          "is james gunn leaving dc",
+          "james gunn dc studios",
+          "dc",
+          "james gunn dc",
+          "peter safran",
+          "jeremy latcham movies",
+          "james gunn dc movies",
+          "james gunn stepping down",
+          "james gun",
+          "dc studios james gunn",
+          "did james gunn leave dc",
+          "james gunn news",
+          "james gunn leaving dc"
+        ],
+        "category_ids": [
+          4
+        ],
+        "first_seen_timestamp": 1794244200
+      },
+      {
+        "query": "pelicans vs warriors",
+        "title": "pelicans vs warriors",
+        "approx_traffic": 100000,
+        "growth_delta": 1000,
+        "trend_direction": "rising",
+        "related_queries": [
+          "pelicans vs warriors",
+          "warriors vs pelicans",
+          "pelicans - warriors",
+          "warriors",
+          "new orleans pelicans vs golden state warriors match player stats",
+          "warriors standings",
+          "pelicans",
+          "new orleans pelicans",
+          "gsw vs pelicans",
+          "new orleans pelicans vs golden state warriors timeline",
+          "warriors score",
+          "warriors game today",
+          "golden state warriors vs new orleans pelicans match player stats",
+          "warriors pelicans",
+          "gs warriors"
+        ],
+        "category_ids": [
+          17
+        ],
+        "first_seen_timestamp": 1794276000
+      },
+      {
+        "query": "jordan davis",
+        "title": "jordan davis",
+        "approx_traffic": 200000,
+        "growth_delta": 1000,
+        "trend_direction": "rising",
+        "related_queries": [
+          "jordan davis",
+          "jordan davis eagles",
+          "nfl trades",
+          "nfl trade deadline 2026",
+          "jordan davis nfl",
+          "jordan davis trade",
+          "nfl trades today",
+          "eagles trade",
+          "nfl trade news",
+          "jaguars trade",
+          "trade deadline",
+          "jordan davis football",
+          "eagles news",
+          "jaguars trades",
+          "jaguars",
+          "nfl news",
+          "eagles trades",
+          "jags trade",
+          "jaguars depth chart",
+          "eagles draft picks",
+          "nfl trade",
+          "jordan davis eagles contract",
+          "eagles 2027 draft picks",
+          "jordan davis traded",
+          "eagles jordan davis",
+          "jordan davis eagles trade",
+          "howie roseman",
+          "james gladstone",
+          "jordon davis",
+          "eagles trade jordan davis",
+          "jordan davis jags",
+          "eagles trade rumors",
+          "is jordan davis good",
+          "did jordan davis get traded"
+        ],
+        "category_ids": [
+          17
+        ],
+        "first_seen_timestamp": 1794260400
+      },
+      {
+        "query": "lakers vs hawks",
+        "title": "lakers vs hawks",
+        "approx_traffic": 100000,
+        "growth_delta": 1000,
+        "trend_direction": "rising",
+        "related_queries": [
+          "lakers vs hawks",
+          "lakers vs atlanta hawks match player stats",
+          "lakers - hawks",
+          "hawks vs lakers",
+          "lakers vs hawks where to watch",
+          "where to watch lakers vs atlanta hawks",
+          "lakers standings",
+          "lakers hawks",
+          "lakers vs atlanta hawks"
+        ],
+        "category_ids": [
+          17
+        ],
+        "first_seen_timestamp": 1794264000
+      },
+      {
+        "query": "spurs vs suns",
+        "title": "spurs vs suns",
+        "approx_traffic": 100000,
+        "growth_delta": 1000,
+        "trend_direction": "rising",
+        "related_queries": [
+          "spurs vs suns",
+          "spurs - suns",
+          "suns vs spurs",
+          "san antonio spurs vs phoenix suns match player stats",
+          "where to watch san antonio spurs vs phoenix suns",
+          "spurs vs suns where to watch"
+        ],
+        "category_ids": [
+          17
+        ],
+        "first_seen_timestamp": 1794272400
+      },
+      {
+        "query": "toukie smith",
+        "title": "toukie smith",
+        "approx_traffic": 50000,
+        "growth_delta": 1000,
+        "trend_direction": "rising",
+        "related_queries": [
+          "toukie smith",
+          "toukie smith 227"
+        ],
+        "category_ids": [
+          4
+        ],
+        "first_seen_timestamp": 1794247800
+      },
+      {
+        "query": "bobby taylor st louis drummer",
+        "title": "bobby taylor st louis drummer",
+        "approx_traffic": 50000,
+        "growth_delta": 1000,
+        "trend_direction": "rising",
+        "related_queries": [
+          "bobby taylor st louis drummer",
+          "drummer"
+        ],
+        "category_ids": [
+          4
+        ],
+        "first_seen_timestamp": 1794251400
+      },
+      {
+        "query": "cavaliers vs hornets",
+        "title": "cavaliers vs hornets",
+        "approx_traffic": 100000,
+        "growth_delta": 1000,
+        "trend_direction": "rising",
+        "related_queries": [
+          "cavaliers vs hornets",
+          "grayson allen",
+          "cavs vs hornets",
+          "hornets",
+          "cavaliers",
+          "cleveland cavaliers vs charlotte hornets match player stats",
+          "tidjane sala\u00fcn",
+          "cavaliers - hornets",
+          "where to watch cleveland cavaliers vs charlotte hornets",
+          "charlotte hornets"
+        ],
+        "category_ids": [
+          17
+        ],
+        "first_seen_timestamp": 1794265200
+      }
+    ]
+  },
+  "fallback_trends": {
+    "fallback_type": "google_autocomplete_us",
+    "reason": "General US Trending Now leaderboard is dominated by sports/politics/news. Fallback provides active US search intent for cat and dog topics.",
+    "total_suggestions": 209,
+    "items": [
+      {
+        "seed_query": "cat behavior",
+        "exact_query": "cat behaviorist near me",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat behavior",
+        "exact_query": "cat behaviorist",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat behavior",
+        "exact_query": "cat behavior explained",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat behavior",
+        "exact_query": "cat behavior meanings",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat behavior",
+        "exact_query": "cat behavior specialist",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat behavior",
+        "exact_query": "cat behavior after returning home from vacation",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat behavior",
+        "exact_query": "cat behavior specialist near me",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat behavior",
+        "exact_query": "cat behavior problems",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat behavior",
+        "exact_query": "cat behavior change",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat behavior",
+        "exact_query": "cat behavioral issues",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat behavior",
+        "exact_query": "cat behavior training",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat behavior",
+        "exact_query": "cat behavior after spay",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat behavior",
+        "exact_query": "cat behavior chart",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat behavior",
+        "exact_query": "cat behaviorist austin",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat behavior",
+        "exact_query": "cat behaviors and what they mean",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat litter box",
+        "exact_query": "cat litter box furniture",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat litter box",
+        "exact_query": "cat litter box enclosure",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat litter box",
+        "exact_query": "cat litter box self cleaning",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat litter box",
+        "exact_query": "cat litter box cabinet",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat litter box",
+        "exact_query": "cat litter box with lid",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat litter box",
+        "exact_query": "cat litter box walmart",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat litter box",
+        "exact_query": "cat litter box nearby",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat litter box",
+        "exact_query": "cat litter box automatic",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat litter box",
+        "exact_query": "cat litter box near me",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat litter box",
+        "exact_query": "cat litter box enclosure furniture",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat litter box",
+        "exact_query": "cat litter box cover",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat litter box",
+        "exact_query": "cat litter box stainless steel",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat litter box",
+        "exact_query": "cat litter box mat",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat litter box",
+        "exact_query": "cat litter box liners",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat litter box",
+        "exact_query": "cat litter box robot",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat enrichment",
+        "exact_query": "cat enrichment toys",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat enrichment",
+        "exact_query": "cat enrichment ideas",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat enrichment",
+        "exact_query": "cat enrichment ideas diy",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat enrichment",
+        "exact_query": "cat enrichment activities",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat enrichment",
+        "exact_query": "cat enrichment videos",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat enrichment",
+        "exact_query": "cat enrichment with toilet paper rolls",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat enrichment",
+        "exact_query": "cat enrichment diy",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat enrichment",
+        "exact_query": "cat enrichment box",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat enrichment",
+        "exact_query": "cat enrichment toys diy",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat enrichment",
+        "exact_query": "cat enrichment feeder",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat enrichment",
+        "exact_query": "cat enrichment box nail file",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat enrichment",
+        "exact_query": "cat enrichment for when you're at work",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat enrichment",
+        "exact_query": "cat enrichment mat",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat enrichment",
+        "exact_query": "cat enrichment puzzles",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat enrichment",
+        "exact_query": "cat enrichment reddit",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "new cat owner",
+        "exact_query": "new cat owner checklist",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "new cat owner",
+        "exact_query": "new cat owner guide",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "new cat owner",
+        "exact_query": "new cat owner tips",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "new cat owner",
+        "exact_query": "new cat owner essentials",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "new cat owner",
+        "exact_query": "new cat owner reddit",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "new cat owner",
+        "exact_query": "new cat owner must haves",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "new cat owner",
+        "exact_query": "new cat owner anxiety",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "new cat owner",
+        "exact_query": "new cat owner starter kit",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "new cat owner",
+        "exact_query": "new cat owner tips reddit",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "new cat owner",
+        "exact_query": "new cat owner law",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "new cat owner",
+        "exact_query": "new cat owner shopping list",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "new cat owner",
+        "exact_query": "new cat ownership laws uk",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "new cat owner",
+        "exact_query": "new cat owner gifts",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "new cat owner",
+        "exact_query": "new cat owner what do i need",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "new cat owner",
+        "exact_query": "new cat owner 101",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat food recall",
+        "exact_query": "cat food recall 2026",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat food recall",
+        "exact_query": "cat food recall 2026 list",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat food recall",
+        "exact_query": "cat food recall list",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat food recall",
+        "exact_query": "cat food recall 2026 list usa",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat food recall",
+        "exact_query": "cat food recall october 2026",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat food recall",
+        "exact_query": "cat food recalls august 2026",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat food recall",
+        "exact_query": "cat food recall brands",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat food recall",
+        "exact_query": "cat food recall brands list",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat food recall",
+        "exact_query": "cat food recall 2026 brands",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat food recall",
+        "exact_query": "cat food recalls september 2026",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat food recall",
+        "exact_query": "cat food recall friskies",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat food recall",
+        "exact_query": "cat food recall 2026 purina",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat food recall",
+        "exact_query": "cat food recall fancy feast",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat food recall",
+        "exact_query": "cat food recall purina",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat food recall",
+        "exact_query": "cat food recall lead",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat winter care",
+        "exact_query": "persian cat winter care",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat winter care",
+        "exact_query": "cat palm winter care",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat winter care",
+        "exact_query": "catmint winter care",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat winter care",
+        "exact_query": "barn cat winter care",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat winter care",
+        "exact_query": "cat's pajamas winter care",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat winter care",
+        "exact_query": "winter cat protection act",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat winter care",
+        "exact_query": "winter cat protection",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat winter care",
+        "exact_query": "cat's pajamas plant winter care",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat winter care",
+        "exact_query": "do cats go outside in winter",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat winter care",
+        "exact_query": "how do cats survive winter",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat winter care",
+        "exact_query": "cat winter car",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat winter care",
+        "exact_query": "cat winter coat",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat winter care",
+        "exact_query": "cat winter cold",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat winter care",
+        "exact_query": "cat winter cat",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "cat winter care",
+        "exact_query": "cat winter",
+        "pet_type": "cat",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "puppy training",
+        "exact_query": "puppy training near me",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "puppy training",
+        "exact_query": "puppy training classes near me",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "puppy training",
+        "exact_query": "puppy training treats",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "puppy training",
+        "exact_query": "puppy training pads",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "puppy training",
+        "exact_query": "puppy training tips",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "puppy training",
+        "exact_query": "puppy training schedule",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "puppy training",
+        "exact_query": "puppy training collar",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "puppy training",
+        "exact_query": "puppy training videos",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "puppy training",
+        "exact_query": "puppy training petsmart",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "puppy training",
+        "exact_query": "puppy training schedule by age",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "puppy training",
+        "exact_query": "puppy training school",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "puppy training",
+        "exact_query": "puppy training app",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "puppy training",
+        "exact_query": "puppy training class",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "puppy training",
+        "exact_query": "puppy training 101",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "puppy training",
+        "exact_query": "puppy training camp",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "reactive dog",
+        "exact_query": "reactive dog training",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "reactive dog",
+        "exact_query": "reactive dog training near me",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "reactive dog",
+        "exact_query": "reactive dog meaning",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "reactive dog",
+        "exact_query": "reactive dog boarding",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "reactive dog",
+        "exact_query": "reactive dog board and train near me",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "reactive dog",
+        "exact_query": "reactive dog boarding near me",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "reactive dog",
+        "exact_query": "reactive dog trainers near me",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "reactive dog",
+        "exact_query": "reactive dog reddit",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "reactive dog",
+        "exact_query": "reactive dog grooming near me",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "reactive dog",
+        "exact_query": "reactive dog vest",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "reactive dog",
+        "exact_query": "reactive dog trainer",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "reactive dog",
+        "exact_query": "reactive dog leash",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "reactive dog",
+        "exact_query": "reactive dog harness",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "reactive dog",
+        "exact_query": "reactive dog breeds",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "reactive dog",
+        "exact_query": "reactive dog training seattle",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "homemade dog treats",
+        "exact_query": "homemade dog treats recipes vet approved",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "homemade dog treats",
+        "exact_query": "homemade dog treats recipe",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "homemade dog treats",
+        "exact_query": "homemade dog treats with pumpkin",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "homemade dog treats",
+        "exact_query": "homemade dog treats with peanut butter",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "homemade dog treats",
+        "exact_query": "homemade dog treats without peanut butter",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "homemade dog treats",
+        "exact_query": "homemade dog treats near me",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "homemade dog treats",
+        "exact_query": "homemade dog treats with pumpkin and peanut butter",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "homemade dog treats",
+        "exact_query": "homemade dog treats with sweet potato",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "homemade dog treats",
+        "exact_query": "homemade dog treats for sensitive stomachs",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "homemade dog treats",
+        "exact_query": "homemade dog treats for itchy skin",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "homemade dog treats",
+        "exact_query": "homemade dog treats with banana",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "homemade dog treats",
+        "exact_query": "homemade dog treats for bad breath",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "homemade dog treats",
+        "exact_query": "homemade dog treats for sale",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "homemade dog treats",
+        "exact_query": "homemade dog treats with pumpkin puree",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "homemade dog treats",
+        "exact_query": "homemade dog treats with oats and peanut butter",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog anxiety",
+        "exact_query": "dog anxiety meds",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog anxiety",
+        "exact_query": "dog anxiety symptoms",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog anxiety",
+        "exact_query": "dog anxiety vest",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog anxiety",
+        "exact_query": "dog anxiety treatment",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog anxiety",
+        "exact_query": "dog anxiety medication",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog anxiety",
+        "exact_query": "dog anxiety medications",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog anxiety",
+        "exact_query": "dog anxiety chews",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog anxiety",
+        "exact_query": "dog anxiety music",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog anxiety",
+        "exact_query": "dog anxiety meds over the counter",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog anxiety",
+        "exact_query": "dog anxiety attack",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog anxiety",
+        "exact_query": "dog anxiety supplements",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog anxiety",
+        "exact_query": "dog anxiety treats",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog anxiety",
+        "exact_query": "dog anxiety toys",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog anxiety",
+        "exact_query": "dog anxiety monologue",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog anxiety",
+        "exact_query": "dog anxiety relief",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "pet friendly home",
+        "exact_query": "pet friendly homes for rent",
+        "pet_type": "pet_care",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "pet friendly home",
+        "exact_query": "pet friendly homes for rent near me",
+        "pet_type": "pet_care",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "pet friendly home",
+        "exact_query": "pet friendly homes for rent by owner",
+        "pet_type": "pet_care",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "pet friendly home",
+        "exact_query": "pet friendly homes for rent by owner near me",
+        "pet_type": "pet_care",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "pet friendly home",
+        "exact_query": "pet friendly homes",
+        "pet_type": "pet_care",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "pet friendly home",
+        "exact_query": "pet friendly homeless shelters near me",
+        "pet_type": "pet_care",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "pet friendly home",
+        "exact_query": "pet friendly homeless shelter",
+        "pet_type": "pet_care",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "pet friendly home",
+        "exact_query": "pet friendly homes near me",
+        "pet_type": "pet_care",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "pet friendly home",
+        "exact_query": "pet friendly homes for rent by private owner",
+        "pet_type": "pet_care",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "pet friendly home",
+        "exact_query": "pet friendly home rentals",
+        "pet_type": "pet_care",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "pet friendly home",
+        "exact_query": "pet friendly home meaning",
+        "pet_type": "pet_care",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "pet friendly home",
+        "exact_query": "pet friendly homes for rent under $1 000 near me",
+        "pet_type": "pet_care",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "pet friendly home",
+        "exact_query": "pet friendly home scents",
+        "pet_type": "pet_care",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "pet friendly home",
+        "exact_query": "pet friendly home remedy for ants",
+        "pet_type": "pet_care",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "pet friendly home",
+        "exact_query": "pet friendly homes for rent under $1 000",
+        "pet_type": "pet_care",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "senior dog care",
+        "exact_query": "senior dog care near me",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "senior dog care",
+        "exact_query": "senior dog care tips",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "senior dog care",
+        "exact_query": "senior dog care guide",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "senior dog care",
+        "exact_query": "senior dog care facilities",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "senior dog care",
+        "exact_query": "senior dog care summit",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "senior dog care",
+        "exact_query": "senior dog caregiver burnout",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "senior dog care",
+        "exact_query": "senior dog care singapore",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "senior dog care",
+        "exact_query": "senior dog care products",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "senior dog care",
+        "exact_query": "senior dog care reddit",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "senior dog care",
+        "exact_query": "senior dog caretaker",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "senior dog care",
+        "exact_query": "senior dog care supplements",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "senior dog care",
+        "exact_query": "senior dog care san diego",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "senior dog care",
+        "exact_query": "senior dog care center",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "senior dog care",
+        "exact_query": "senior dog care home",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "senior dog care",
+        "exact_query": "senior dog care calgary",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog food recall",
+        "exact_query": "dog food recall 2026",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog food recall",
+        "exact_query": "dog food recall today",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog food recall",
+        "exact_query": "dog food recall august 2026",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog food recall",
+        "exact_query": "dog food recall salmonella",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog food recall",
+        "exact_query": "dog food recall list",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog food recall",
+        "exact_query": "dog food recall 2026 list",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog food recall",
+        "exact_query": "dog food recall purina",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog food recall",
+        "exact_query": "dog food recall brands",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog food recall",
+        "exact_query": "dog food recall purina one",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog food recall",
+        "exact_query": "dog food recall blue buffalo",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog food recall",
+        "exact_query": "dog food recall blindness",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog food recall",
+        "exact_query": "dog food recall pedigree",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog food recall",
+        "exact_query": "dog food recalled in 11 states",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog food recall",
+        "exact_query": "dog food recall july 2026",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog food recall",
+        "exact_query": "dog food recalls current",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog winter care",
+        "exact_query": "dog winter care tips",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog winter care",
+        "exact_query": "dog winter protection",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog winter care",
+        "exact_query": "dog paws winter care",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog winter care",
+        "exact_query": "street dog winter care",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog winter care",
+        "exact_query": "winter pet care",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog winter care",
+        "exact_query": "winter pet care recommendations",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog winter care",
+        "exact_query": "pet care winter garden",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog winter care",
+        "exact_query": "small dogs winter care",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog winter care",
+        "exact_query": "dog daycare winter park",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog winter care",
+        "exact_query": "dog daycare winter haven",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog winter care",
+        "exact_query": "dog daycare winter garden",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog winter care",
+        "exact_query": "dog daycare winter park fl",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog winter care",
+        "exact_query": "dog daycare winter park co",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      },
+      {
+        "seed_query": "dog winter care",
+        "exact_query": "small dog breeds winter care",
+        "pet_type": "dog",
+        "source": "Google Autocomplete (US Fallback)",
+        "trend_direction": "rising_intent",
+        "scrape_timestamp": "2026-11-10T10:25:05.236187+00:00"
+      }
+    ]
+  }
+}

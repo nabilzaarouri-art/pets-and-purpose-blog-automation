@@ -1,0 +1,1050 @@
+{
+  "source": "Source C - Cat Seed Keywords",
+  "geo": "US",
+  "scrape_timestamp_utc": "2026-11-10T10:07:25.939342+00:00",
+  "keywords": {
+    "cat behavior": {
+      "keyword": "cat behavior",
+      "timeframes": {
+        "today 3-m": {
+          "status": "success",
+          "iot_summary": {
+            "points_count": 93,
+            "mean": 54.924731182795696,
+            "recent_4w_mean": 49.82,
+            "prior_8w_mean": 57.12
+          },
+          "top_queries": [
+            {
+              "query": "male cat behavior",
+              "value": 100
+            },
+            {
+              "query": "black cat behavior",
+              "value": 79
+            },
+            {
+              "query": "kitten behavior",
+              "value": 76
+            },
+            {
+              "query": "black cat",
+              "value": 76
+            },
+            {
+              "query": "cat behavior problems",
+              "value": 65
+            },
+            {
+              "query": "orange cat",
+              "value": 43
+            },
+            {
+              "query": "cat tail behavior",
+              "value": 40
+            },
+            {
+              "query": "orange cat behavior",
+              "value": 39
+            },
+            {
+              "query": "pregnant cat behavior",
+              "value": 26
+            },
+            {
+              "query": "understanding cat behavior",
+              "value": 22
+            },
+            {
+              "query": "cat behavior specialist",
+              "value": 21
+            },
+            {
+              "query": "cat body language",
+              "value": 19
+            },
+            {
+              "query": "cat in heat behavior",
+              "value": 18
+            },
+            {
+              "query": "ragdoll cat",
+              "value": 18
+            },
+            {
+              "query": "tabby cat behavior",
+              "value": 16
+            },
+            {
+              "query": "cat behavior body language",
+              "value": 16
+            },
+            {
+              "query": "internet cat behavior welfare study",
+              "value": 9
+            },
+            {
+              "query": "how to make sushi",
+              "value": 6
+            },
+            {
+              "query": "cheapest flights to tokyo",
+              "value": 4
+            },
+            {
+              "query": "best laptop for work",
+              "value": 1
+            }
+          ],
+          "rising_queries": [
+            {
+              "query": "internet cat behavior welfare study",
+              "value": 750
+            },
+            {
+              "query": "ragdoll cat",
+              "value": 100
+            },
+            {
+              "query": "tabby cat behavior",
+              "value": 100
+            },
+            {
+              "query": "pregnant cat behavior",
+              "value": 90
+            },
+            {
+              "query": "understanding cat behavior",
+              "value": 60
+            },
+            {
+              "query": "cat behavior problems",
+              "value": 60
+            }
+          ],
+          "raw_rising_count": 9,
+          "filtered_rising_count": 6
+        },
+        "today 12-m": {
+          "status": "success",
+          "iot_summary": {
+            "points_count": 53,
+            "mean": 53.905660377358494,
+            "monthly_averages": {
+              "2025-11": 43.5,
+              "2025-12": 46.8,
+              "2026-01": 54.5,
+              "2026-02": 89.0,
+              "2026-03": 63.4,
+              "2026-04": 65.5,
+              "2026-05": 68.0,
+              "2026-06": 81.8,
+              "2026-07": 45.5,
+              "2026-08": 32.4,
+              "2026-09": 36.2,
+              "2026-10": 32.8,
+              "2026-11": 28.0
+            }
+          },
+          "top_queries": [
+            {
+              "query": "cats",
+              "value": 100
+            },
+            {
+              "query": "cat behavior change",
+              "value": 51
+            },
+            {
+              "query": "black cat",
+              "value": 41
+            },
+            {
+              "query": "black cat behavior",
+              "value": 40
+            },
+            {
+              "query": "male cat behavior",
+              "value": 35
+            },
+            {
+              "query": "cat behavior training",
+              "value": 28
+            },
+            {
+              "query": "orange cat",
+              "value": 19
+            },
+            {
+              "query": "orange cat behavior",
+              "value": 19
+            },
+            {
+              "query": "aggressive cat behavior",
+              "value": 19
+            },
+            {
+              "query": "cat behavior problems",
+              "value": 18
+            },
+            {
+              "query": "cat behavior issues",
+              "value": 16
+            },
+            {
+              "query": "cat tail behavior",
+              "value": 14
+            },
+            {
+              "query": "cat in heat behavior",
+              "value": 13
+            },
+            {
+              "query": "lost cat behavior",
+              "value": 11
+            },
+            {
+              "query": "cat behavior explained",
+              "value": 9
+            },
+            {
+              "query": "cat behavior chart",
+              "value": 8
+            },
+            {
+              "query": "understanding cat behavior",
+              "value": 8
+            },
+            {
+              "query": "cat breeds",
+              "value": 8
+            },
+            {
+              "query": "pregnant cat behavior",
+              "value": 7
+            },
+            {
+              "query": "feral cat behavior",
+              "value": 6
+            },
+            {
+              "query": "cat behavior specialist",
+              "value": 6
+            },
+            {
+              "query": "cat behavior body language",
+              "value": 6
+            },
+            {
+              "query": "tabby cat behavior",
+              "value": 5
+            },
+            {
+              "query": "walmart near me",
+              "value": 4
+            },
+            {
+              "query": "why is my cat vomiting",
+              "value": 2
+            }
+          ],
+          "rising_queries": [
+            {
+              "query": "cat licking behavior study",
+              "value": 27350
+            },
+            {
+              "query": "internet cat behavior welfare study",
+              "value": 12650
+            },
+            {
+              "query": "why is my cat vomiting",
+              "value": 750
+            }
+          ],
+          "raw_rising_count": 6,
+          "filtered_rising_count": 3
+        }
+      },
+      "autocomplete_variations": {
+        "cat behavior": [
+          "cat behavior",
+          "cat behaviorist",
+          "cat behaviorist near me",
+          "cat behavior explained",
+          "cat behaviors to worry about",
+          "cat behavior meanings",
+          "cat behavior specialist",
+          "cat behavior body language",
+          "cat behavior specialist near me",
+          "cat behaviors and what they mean"
+        ],
+        "cat behavior tips": [
+          "cat behavior tips",
+          "cat behavior guide",
+          "cat behaviour help",
+          "cat behaviour tips",
+          "cat behavior help",
+          "cat behavior help near me",
+          "cat behavior advice",
+          "cat behavior guide reddit",
+          "cat behaviour guide pdf",
+          "cat personality guide"
+        ],
+        "cat behavior indoor": [
+          "feral cat behavior indoors",
+          "indoor cat behavior"
+        ],
+        "cat behavior winter": [
+          "cat winter behavior",
+          "cat behavior changes in winter"
+        ]
+      },
+      "analysis": {
+        "trend_direction_3m": "declining",
+        "seasonality_classification_12m": "seasonal_winter_holiday_low",
+        "holiday_winter_context": "Winter/holiday interest is lower (-20.4% below rest of year); peaks in warmer months.",
+        "winter_timing_implication": "Mid-November represents the transition into colder indoor months and holiday disruptions. Indoor cats face reduced stimulation, cold flooring affecting litter box usage/placement, and holiday guest stress triggering territorial or anxiety-related behavioral changes."
+      }
+    },
+    "cat litter box": {
+      "keyword": "cat litter box",
+      "timeframes": {
+        "today 3-m": {
+          "status": "success",
+          "iot_summary": {
+            "points_count": 93,
+            "mean": 79.33333333333333,
+            "recent_4w_mean": 75.18,
+            "prior_8w_mean": 81.12
+          },
+          "top_queries": [
+            {
+              "query": "cat litter box automatic",
+              "value": 100
+            },
+            {
+              "query": "automatic litter box",
+              "value": 96
+            },
+            {
+              "query": "best cat litter box",
+              "value": 74
+            },
+            {
+              "query": "best cat litter",
+              "value": 73
+            },
+            {
+              "query": "best litter box",
+              "value": 73
+            },
+            {
+              "query": "self cleaning litter box",
+              "value": 42
+            },
+            {
+              "query": "cat litter box self cleaning",
+              "value": 41
+            },
+            {
+              "query": "cat peeing outside litter box",
+              "value": 41
+            },
+            {
+              "query": "litter box enclosure",
+              "value": 36
+            },
+            {
+              "query": "cat litter box enclosure",
+              "value": 36
+            },
+            {
+              "query": "stainless steel cat litter box",
+              "value": 35
+            },
+            {
+              "query": "stainless steel litter box",
+              "value": 35
+            },
+            {
+              "query": "large cat litter box",
+              "value": 34
+            },
+            {
+              "query": "cat food",
+              "value": 33
+            },
+            {
+              "query": "cat pooping outside litter box",
+              "value": 31
+            },
+            {
+              "query": "robot litter box",
+              "value": 30
+            },
+            {
+              "query": "robot cat litter box",
+              "value": 30
+            },
+            {
+              "query": "litter robot",
+              "value": 30
+            },
+            {
+              "query": "litter box furniture",
+              "value": 27
+            },
+            {
+              "query": "cat litter box furniture",
+              "value": 27
+            },
+            {
+              "query": "cat litter box self-cleaning",
+              "value": 23
+            },
+            {
+              "query": "best automatic litter box",
+              "value": 21
+            },
+            {
+              "query": "best automatic cat litter box",
+              "value": 21
+            },
+            {
+              "query": "smart cat litter box",
+              "value": 21
+            },
+            {
+              "query": "cat litter box near me",
+              "value": 20
+            }
+          ],
+          "rising_queries": [
+            {
+              "query": "moonbox cat litter box",
+              "value": 1150
+            },
+            {
+              "query": "moon litter box",
+              "value": 120
+            },
+            {
+              "query": "why does my cat keep pooping outside the litter box",
+              "value": 110
+            },
+            {
+              "query": "moon cat litter box",
+              "value": 110
+            },
+            {
+              "query": "cat keeps pooping outside litter box",
+              "value": 90
+            },
+            {
+              "query": "why is my cat peeing outside the litter box",
+              "value": 80
+            },
+            {
+              "query": "why is my cat pooping outside the litter box",
+              "value": 80
+            },
+            {
+              "query": "cat peeing outside litter box",
+              "value": 70
+            },
+            {
+              "query": "dr elsey cat litter",
+              "value": 70
+            },
+            {
+              "query": "why does my cat pee outside the litter box",
+              "value": 60
+            },
+            {
+              "query": "cat pooping outside litter box",
+              "value": 50
+            },
+            {
+              "query": "why is my cat laying in the litter box",
+              "value": 40
+            }
+          ],
+          "raw_rising_count": 12,
+          "filtered_rising_count": 12
+        },
+        "today 12-m": {
+          "status": "success",
+          "iot_summary": {
+            "points_count": 53,
+            "mean": 57.37735849056604,
+            "monthly_averages": {
+              "2025-11": 47.8,
+              "2025-12": 47.0,
+              "2026-01": 42.2,
+              "2026-02": 40.0,
+              "2026-03": 52.0,
+              "2026-04": 83.0,
+              "2026-05": 78.8,
+              "2026-06": 85.2,
+              "2026-07": 54.8,
+              "2026-08": 53.6,
+              "2026-09": 53.0,
+              "2026-10": 51.0,
+              "2026-11": 51.5
+            }
+          },
+          "top_queries": [
+            {
+              "query": "cat litter box automatic",
+              "value": 100
+            },
+            {
+              "query": "automatic litter box",
+              "value": 99
+            },
+            {
+              "query": "best cat litter box",
+              "value": 65
+            },
+            {
+              "query": "best cat litter",
+              "value": 65
+            },
+            {
+              "query": "self-cleaning cat litter box",
+              "value": 46
+            },
+            {
+              "query": "self cleaning litter box",
+              "value": 46
+            },
+            {
+              "query": "cat litter box self cleaning",
+              "value": 45
+            },
+            {
+              "query": "self cleaning cat litter box",
+              "value": 44
+            },
+            {
+              "query": "large cat litter box",
+              "value": 43
+            },
+            {
+              "query": "smart cat litter box",
+              "value": 41
+            },
+            {
+              "query": "stainless steel litter box",
+              "value": 39
+            },
+            {
+              "query": "stainless steel cat litter box",
+              "value": 37
+            },
+            {
+              "query": "litter box enclosure",
+              "value": 36
+            },
+            {
+              "query": "cat litter box enclosure",
+              "value": 35
+            },
+            {
+              "query": "cat food",
+              "value": 31
+            },
+            {
+              "query": "cat litter box furniture",
+              "value": 27
+            },
+            {
+              "query": "electric cat litter box",
+              "value": 25
+            },
+            {
+              "query": "litter robot",
+              "value": 23
+            },
+            {
+              "query": "cat peeing outside litter box",
+              "value": 22
+            },
+            {
+              "query": "robot cat litter box",
+              "value": 22
+            },
+            {
+              "query": "cat pooping outside litter box",
+              "value": 19
+            },
+            {
+              "query": "best automatic cat litter box",
+              "value": 16
+            },
+            {
+              "query": "metal cat litter box",
+              "value": 14
+            },
+            {
+              "query": "hidden cat litter box",
+              "value": 14
+            },
+            {
+              "query": "cat litter box cabinet",
+              "value": 14
+            }
+          ],
+          "rising_queries": [
+            {
+              "query": "moonbox cat litter box",
+              "value": 10150
+            },
+            {
+              "query": "electric cat litter box",
+              "value": 400
+            },
+            {
+              "query": "self-cleaning cat litter box",
+              "value": 400
+            },
+            {
+              "query": "smart cat litter box",
+              "value": 250
+            },
+            {
+              "query": "stainless steel litter box",
+              "value": 130
+            },
+            {
+              "query": "cat litter box cabinet",
+              "value": 120
+            },
+            {
+              "query": "metal cat litter box",
+              "value": 120
+            },
+            {
+              "query": "stainless steel cat litter box",
+              "value": 120
+            },
+            {
+              "query": "large cat litter box",
+              "value": 90
+            },
+            {
+              "query": "cat litter box enclosure",
+              "value": 80
+            },
+            {
+              "query": "cat litter box automatic",
+              "value": 80
+            },
+            {
+              "query": "litter box enclosure",
+              "value": 80
+            },
+            {
+              "query": "automatic litter box",
+              "value": 80
+            },
+            {
+              "query": "hidden cat litter box",
+              "value": 80
+            },
+            {
+              "query": "extra large cat litter box",
+              "value": 70
+            },
+            {
+              "query": "cat food",
+              "value": 60
+            },
+            {
+              "query": "best automatic cat litter box",
+              "value": 60
+            },
+            {
+              "query": "cat litter box self cleaning",
+              "value": 50
+            },
+            {
+              "query": "auto cat litter box",
+              "value": 50
+            },
+            {
+              "query": "self cleaning cat litter box",
+              "value": 50
+            },
+            {
+              "query": "self cleaning litter box",
+              "value": 40
+            }
+          ],
+          "raw_rising_count": 21,
+          "filtered_rising_count": 21
+        }
+      },
+      "autocomplete_variations": {
+        "cat litter box": [
+          "cat litter box",
+          "cat litter box enclosure",
+          "cat litter box automatic",
+          "cat litter box furniture",
+          "cat litter box self cleaning",
+          "cat litter box cabinet",
+          "cat litter box with lid",
+          "cat litter box nearby",
+          "cat litter box near me",
+          "cat litter box stainless steel"
+        ],
+        "cat litter box tips": [
+          "cat litter box tips",
+          "cat litter box tips reddit",
+          "cat litter box advice",
+          "cat litter box help",
+          "ikea cat litter box hacks",
+          "smart cat litter box help",
+          "cat litter tray tips",
+          "cat litter box hacks",
+          "cat litter box tricks",
+          "cat litter box secret"
+        ],
+        "cat litter box indoor": [
+          "cat litter box indoor",
+          "cat litter box enclosure indoor",
+          "cat cage with litter box indoor",
+          "indoor cat litter box pregnant",
+          "cleaning indoor cat litter box while pregnant",
+          "cat house indoor with litter box",
+          "cat litter tray indoor",
+          "cat litter box inside cabinet",
+          "cat litter box inside tote",
+          "cat litter box interior design"
+        ],
+        "cat litter box winter": [
+          "cat litter box snow globe",
+          "cat litter box snow globe amazon",
+          "cat litter box snow",
+          "cat litter tray snow globe",
+          "kitty litter box snow globe",
+          "black cat litter box snow globe"
+        ]
+      },
+      "analysis": {
+        "trend_direction_3m": "flat",
+        "seasonality_classification_12m": "seasonal_winter_holiday_low",
+        "holiday_winter_context": "Winter/holiday interest is lower (-24.1% below rest of year); peaks in warmer months.",
+        "winter_timing_implication": "Mid-November represents the transition into colder indoor months and holiday disruptions. Indoor cats face reduced stimulation, cold flooring affecting litter box usage/placement, and holiday guest stress triggering territorial or anxiety-related behavioral changes."
+      }
+    },
+    "cat enrichment": {
+      "keyword": "cat enrichment",
+      "timeframes": {
+        "today 3-m": {
+          "status": "success",
+          "iot_summary": {
+            "points_count": 93,
+            "mean": 9.666666666666666,
+            "recent_4w_mean": 15.89,
+            "prior_8w_mean": 6.98
+          },
+          "top_queries": [
+            {
+              "query": "cat enrichment ideas",
+              "value": 100
+            },
+            {
+              "query": "enrichment for cats",
+              "value": 81
+            },
+            {
+              "query": "diy cat enrichment",
+              "value": 71
+            },
+            {
+              "query": "indoor cat enrichment",
+              "value": 46
+            },
+            {
+              "query": "cat enrichment activities",
+              "value": 28
+            },
+            {
+              "query": "cat tree",
+              "value": 16
+            },
+            {
+              "query": "chewy",
+              "value": 14
+            },
+            {
+              "query": "cat nail file enrichment box",
+              "value": 10
+            }
+          ],
+          "rising_queries": [
+            {
+              "query": "cat enrichment ideas",
+              "value": 130
+            },
+            {
+              "query": "diy cat enrichment",
+              "value": 100
+            },
+            {
+              "query": "cat enrichment activities",
+              "value": 70
+            }
+          ],
+          "raw_rising_count": 4,
+          "filtered_rising_count": 3
+        },
+        "today 12-m": {
+          "status": "success",
+          "iot_summary": {
+            "points_count": 53,
+            "mean": 44.54716981132076,
+            "monthly_averages": {
+              "2025-11": 30.2,
+              "2025-12": 38.0,
+              "2026-01": 36.0,
+              "2026-02": 40.2,
+              "2026-03": 51.0,
+              "2026-04": 86.8,
+              "2026-05": 74.6,
+              "2026-06": 62.8,
+              "2026-07": 34.2,
+              "2026-08": 29.2,
+              "2026-09": 26.5,
+              "2026-10": 27.0,
+              "2026-11": 30.0
+            }
+          },
+          "top_queries": [
+            {
+              "query": "cat toys",
+              "value": 100
+            },
+            {
+              "query": "indoor cat enrichment",
+              "value": 70
+            },
+            {
+              "query": "enrichment for cats",
+              "value": 62
+            },
+            {
+              "query": "cat enrichment ideas",
+              "value": 52
+            },
+            {
+              "query": "cat enrichment diy",
+              "value": 38
+            },
+            {
+              "query": "cat enrichment activities",
+              "value": 22
+            },
+            {
+              "query": "pure enrichment mistaire ultrasonic cool mist humidifier",
+              "value": 21
+            },
+            {
+              "query": "enrichment toys for cats",
+              "value": 19
+            },
+            {
+              "query": "cat tree",
+              "value": 16
+            },
+            {
+              "query": "cat nail file enrichment box",
+              "value": 13
+            },
+            {
+              "query": "cat puzzle toys",
+              "value": 11
+            },
+            {
+              "query": "pure enrichment purezone mini portable air purifier",
+              "value": 8
+            },
+            {
+              "query": "cat tunnel",
+              "value": 6
+            },
+            {
+              "query": "cat wheel",
+              "value": 6
+            },
+            {
+              "query": "cat scratch puzzle enrichment box nail file",
+              "value": 5
+            }
+          ],
+          "rising_queries": [
+            {
+              "query": "cat tunnel",
+              "value": 250
+            },
+            {
+              "query": "cat scratch puzzle enrichment box nail file",
+              "value": 200
+            },
+            {
+              "query": "indoor cat enrichment",
+              "value": 180
+            },
+            {
+              "query": "cat nail file enrichment box",
+              "value": 100
+            }
+          ],
+          "raw_rising_count": 6,
+          "filtered_rising_count": 4
+        }
+      },
+      "autocomplete_variations": {
+        "cat enrichment": [
+          "cat enrichment",
+          "cat enrichment toys",
+          "cat enrichment ideas",
+          "cat enrichment ideas diy",
+          "cat enrichment activities",
+          "cat enrichment videos",
+          "cat enrichment diy",
+          "cat enrichment feeder",
+          "cat enrichment toys diy",
+          "cat enrichment toilet paper roll"
+        ],
+        "cat enrichment tips": [
+          "cat enrichment tips",
+          "cat enrichment guide"
+        ],
+        "cat enrichment indoor": [
+          "cat enrichment indoor",
+          "cat enrichment ideas indoor",
+          "indoor cat enrichment ideas diy",
+          "cat enrichment inside",
+          "cat enrichment toys indoor",
+          "indoor cat enrichment activities",
+          "indoor cat enrichment ohio state",
+          "indoor cat enrichment reddit",
+          "indoor cat enrichment diy"
+        ],
+        "cat enrichment winter": [
+          "cat snow enrichment"
+        ]
+      },
+      "analysis": {
+        "trend_direction_3m": "rising",
+        "seasonality_classification_12m": "seasonal_winter_holiday_low",
+        "holiday_winter_context": "Winter/holiday interest is lower (-29.5% below rest of year); peaks in warmer months.",
+        "winter_timing_implication": "Mid-November represents the transition into colder indoor months and holiday disruptions. Indoor cats face reduced stimulation, cold flooring affecting litter box usage/placement, and holiday guest stress triggering territorial or anxiety-related behavioral changes."
+      }
+    },
+    "new cat owner": {
+      "keyword": "new cat owner",
+      "timeframes": {
+        "today 3-m": {
+          "status": "success",
+          "iot_summary": {
+            "points_count": 93,
+            "mean": 10.946236559139784,
+            "recent_4w_mean": 33.68,
+            "prior_8w_mean": 1.15
+          },
+          "top_queries": [
+            {
+              "query": "new cat owner guide",
+              "value": 100
+            }
+          ],
+          "rising_queries": [],
+          "raw_rising_count": 0,
+          "filtered_rising_count": 0
+        },
+        "today 12-m": {
+          "status": "success",
+          "iot_summary": {
+            "points_count": 53,
+            "mean": 59.83018867924528,
+            "monthly_averages": {
+              "2025-11": 37.0,
+              "2025-12": 52.2,
+              "2026-01": 45.0,
+              "2026-02": 68.2,
+              "2026-03": 75.2,
+              "2026-04": 84.8,
+              "2026-05": 79.2,
+              "2026-06": 82.8,
+              "2026-07": 42.8,
+              "2026-08": 32.2,
+              "2026-09": 37.2,
+              "2026-10": 65.8,
+              "2026-11": 87.5
+            }
+          },
+          "top_queries": [
+            {
+              "query": "new cat owner guide",
+              "value": 100
+            },
+            {
+              "query": "new cat owner tips",
+              "value": 70
+            }
+          ],
+          "rising_queries": [
+            {
+              "query": "new cat owner guide",
+              "value": 60
+            }
+          ],
+          "raw_rising_count": 1,
+          "filtered_rising_count": 1
+        }
+      },
+      "autocomplete_variations": {
+        "new cat owner": [
+          "new cat owner guide",
+          "new cat owner checklist",
+          "new cat owner tips",
+          "new cat owner",
+          "new cat owner essentials",
+          "new cat owner reddit",
+          "new cat owner anxiety",
+          "new cat owner must haves",
+          "new cat owner law",
+          "new cat owner starter kit"
+        ],
+        "new cat owner tips": [
+          "new cat owner tips",
+          "new cat owner tips reddit",
+          "new cat owner guide",
+          "new cat owner guide reddit"
+        ],
+        "new cat owner indoor": [],
+        "new cat owner winter": []
+      },
+      "analysis": {
+        "trend_direction_3m": "rising",
+        "seasonality_classification_12m": "seasonal_winter_holiday_low",
+        "holiday_winter_context": "Winter/holiday interest is lower (-19.3% below rest of year); peaks in warmer months.",
+        "winter_timing_implication": "Mid-November represents the transition into colder indoor months and holiday disruptions. Indoor cats face reduced stimulation, cold flooring affecting litter box usage/placement, and holiday guest stress triggering territorial or anxiety-related behavioral changes."
+      }
+    }
+  },
+  "raw_files": [
+    "C:\\Users\\admin\\.gemini\\antigravity\\scratch\\trends_research\\data\\raw\\source_c\\cat_behavior_3m.json",
+    "C:\\Users\\admin\\.gemini\\antigravity\\scratch\\trends_research\\data\\raw\\source_c\\cat_behavior_12m.json",
+    "C:\\Users\\admin\\.gemini\\antigravity\\scratch\\trends_research\\data\\raw\\source_c\\cat_litter_box_3m.json",
+    "C:\\Users\\admin\\.gemini\\antigravity\\scratch\\trends_research\\data\\raw\\source_c\\cat_litter_box_12m.json",
+    "C:\\Users\\admin\\.gemini\\antigravity\\scratch\\trends_research\\data\\raw\\source_c\\cat_enrichment_3m.json",
+    "C:\\Users\\admin\\.gemini\\antigravity\\scratch\\trends_research\\data\\raw\\source_c\\cat_enrichment_12m.json",
+    "C:\\Users\\admin\\.gemini\\antigravity\\scratch\\trends_research\\data\\raw\\source_c\\new_cat_owner_3m.json",
+    "C:\\Users\\admin\\.gemini\\antigravity\\scratch\\trends_research\\data\\raw\\source_c\\new_cat_owner_12m.json"
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "site": "petsandpurpose.net",
+  "total_posts": 4,
+  "categories": {
+    "1": {
+      "name": "Blog",
+      "slug": "blog",
+      "count": 3,
+      "link": "https://petsandpurpose.net/category/blog/"
+    },
+    "17": {
+      "name": "Cat Blog",
+      "slug": "cat-blog",
+      "count": 2,
+      "link": "https://petsandpurpose.net/category/blog/cat-blog/"
+    },
+    "19": {
+      "name": "Cat Guides",
+      "slug": "cat-guides",
+      "count": 0,
+      "link": "https://petsandpurpose.net/category/guides/cat-guides/"
+    },
+    "15": {
+      "name": "Cat Products",
+      "slug": "cat-products",
+      "count": 0,
+      "link": "https://petsandpurpose.net/category/products/cat-products/"
+    },
+    "18": {
+      "name": "Dog Blog",
+      "slug": "dog-blog",
+      "count": 1,
+      "link": "https://petsandpurpose.net/category/blog/dog-blog/"
+    },
+    "20": {
+      "name": "Dog Guides",
+      "slug": "dog-guides",
+      "count": 0,
+      "link": "https://petsandpurpose.net/category/guides/dog-guides/"
+    },
+    "16": {
+      "name": "Dog Products",
+      "slug": "dog-products",
+      "count": 0,
+      "link": "https://petsandpurpose.net/category/products/dog-products/"
+    },
+    "14": {
+      "name": "Guides",
+      "slug": "guides",
+      "count": 0,
+      "link": "https://petsandpurpose.net/category/guides/"
+    },
+    "21": {
+      "name": "Pet Nutrition",
+      "slug": "pet-nutrition",
+      "count": 0,
+      "link": "https://petsandpurpose.net/category/pet-nutrition/"
+    },
+    "13": {
+      "name": "Products",
+      "slug": "products",
+      "count": 0,
+      "link": "https://petsandpurpose.net/category/products/"
+    }
+  },
+  "posts": [
+    {
+      "id": 475,
+      "title": "First-Time Dog Owner Guide: 15 Things to Know Before Getting a Dog",
+      "slug": "first-time-dog-owner-guide",
+      "link": "https://petsandpurpose.net/first-time-dog-owner-guide/",
+      "date": "2026-11-05T16:20:21",
+      "modified": "2026-11-05T16:20:23",
+      "categories": [
+        "Blog",
+        "Dog Blog"
+      ],
+      "excerpt": "<p>Bringing a dog home is an exciting experience, but becoming&#8230;</p>\n"
+    },
+    {
+      "id": 465,
+      "title": "First-Time Cat Owner Guide: 20 Essential Tips for New Owners",
+      "slug": "first-time-cat-owner-guide",
+      "link": "https://petsandpurpose.net/first-time-cat-owner-guide/",
+      "date": "2026-11-05T11:54:27",
+      "modified": "2026-11-05T11:54:28",
+      "categories": [
+        "Blog",
+        "Cat Blog"
+      ],
+      "excerpt": "<p>Introduction to first-time cat owner guide This first-time cat owner&#8230;</p>\n"
+    },
+    {
+      "id": 451,
+      "title": "Pet-Friendly Home Design: 10 Amazing Ideas for a Stylish Home",
+      "slug": "pet-friendly-home-design",
+      "link": "https://petsandpurpose.net/pet-friendly-home-design/",
+      "date": "2026-11-04T16:40:00",
+      "modified": "2026-11-04T16:41:47",
+      "categories": [
+        "Blog"
+      ],
+      "excerpt": "<p>Creating a beautiful home doesn&#8217;t mean sacrificing comfort for your&#8230;</p>\n"
+    },
+    {
+      "id": 433,
+      "title": "How to Build a Catio: 9 Amazing DIY Ideas for Safe, Happy Cats",
+      "slug": "how-to-build-a-catio",
+      "link": "https://petsandpurpose.net/how-to-build-a-catio/",
+      "date": "2026-10-28T12:13:26",
+      "modified": "2026-10-28T13:24:13",
+      "categories": [
+        "Cat Blog"
+      ],
+      "excerpt": "<p>If you want your cat to enjoy fresh air without&#8230;</p>\n"
+    }
+  ],
+  "pages": [
+    {
+      "id": 250,
+      "title": "Home",
+      "slug": "home",
+      "link": "https://petsandpurpose.net/"
+    },
+    {
+      "id": 205,
+      "title": "Dogs products",
+      "slug": "dogs-products",
+      "link": "https://petsandpurpose.net/dogs-products/"
+    },
+    {
+      "id": 204,
+      "title": "Dogs guides",
+      "slug": "dogs-guides",
+      "link": "https://petsandpurpose.net/dogs-guides/"
+    },
+    {
+      "id": 203,
+      "title": "Dogs blog",
+      "slug": "dogs-blog",
+      "link": "https://petsandpurpose.net/dogs-blog/"
+    },
+    {
+      "id": 202,
+      "title": "Cats products",
+      "slug": "cats-products",
+      "link": "https://petsandpurpose.net/cats-products/"
+    },
+    {
+      "id": 201,
+      "title": "Cats guides",
+      "slug": "cats-guides",
+      "link": "https://petsandpurpose.net/cats-guides/"
+    },
+    {
+      "id": 198,
+      "title": "Cats blog",
+      "slug": "cats-blog",
+      "link": "https://petsandpurpose.net/cats-blog/"
+    },
+    {
+      "id": 56,
+      "title": "Terms of service",
+      "slug": "terms-of-service",
+      "link": "https://petsandpurpose.net/terms-of-service/"
+    },
+    {
+      "id": 55,
+      "title": "Privacy policy",
+      "slug": "privacy-policy",
+      "link": "https://petsandpurpose.net/privacy-policy/"
+    },
+    {
+      "id": 54,
+      "title": "Disclaimer",
+      "slug": "disclaimer",
+      "link": "https://petsandpurpose.net/disclaimer/"
+    },
+    {
+      "id": 45,
+      "title": "About us",
+      "slug": "about-us",
+      "link": "https://petsandpurpose.net/about-us/"
+    },
+    {
+      "id": 44,
+      "title": "Blog",
+      "slug": "blog",
+      "link": "https://petsandpurpose.net/blog/"
+    },
+    {
+      "id": 43,
+      "title": "Contact us",
+      "slug": "contact-us",
+      "link": "https://petsandpurpose.net/contact-us/"
+    },
+    {
+      "id": 42,
+      "title": "Product",
+      "slug": "product",
+      "link": "https://petsandpurpose.net/product/"
+    },
+    {
+      "id": 41,
+      "title": "Guides",
+      "slug": "guides",
+      "link": "https://petsandpurpose.net/guides/"
+    }
+  ]
+}

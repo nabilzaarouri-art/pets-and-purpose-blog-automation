@@ -1,0 +1,30 @@
+name: Daily Pet Blog Generator
+
+on:
+  schedule:
+    # Runs at 11:00 AM UTC every day (1 hour after Windows Task Scheduler)
+    - cron: '0 11 * * *'
+  workflow_dispatch: # Allows manual trigger from GitHub Actions tab
+
+jobs:
+  run-generator:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run Autonomous Generator
+        env:
+          WP_URL: ${{ secrets.WP_URL || 'https://petsandpurpose.net' }}
+          WP_USER: ${{ secrets.WP_USER || 'nabilzaary' }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD || 'S9HTukS3Y6oi7uiCuN4tL5A7' }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY || 're_L2ie82d2_Eyw7wnqbU2Z9q7ExepSEARy6' }}
+          NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL || 'nabil.zaarouri@gmail.com' }}
+        run: |
+          python scripts/autonomous_daily_generator.py

@@ -1,0 +1,128 @@
+{
+  "site": "petsandpurpose.net",
+  "scraped_at": "2026-11-10T10:04:26Z",
+  "verification_source": "WordPress REST API (wp-json/wp/v2/posts, wp-json/wp/v2/pages) & RSS feed (/feed/)",
+  "total_published_posts": 4,
+  "published_articles": [
+    {
+      "id": 475,
+      "title": "First-Time Dog Owner Guide: 15 Things to Know Before Getting a Dog",
+      "slug": "first-time-dog-owner-guide",
+      "url": "https://petsandpurpose.net/first-time-dog-owner-guide/",
+      "date": "2026-11-05T16:20:21",
+      "pet_type": "dog",
+      "categories": ["Blog", "Dog Blog"],
+      "subtopics_covered": [
+        "15 things before getting a dog",
+        "budget and preparation for dog",
+        "dog veterinary visits and vaccinations",
+        "daily routine and exercise",
+        "basic dog proofing home"
+      ],
+      "blacklist_rule": "Skip general first-time dog owner checklists, getting your first dog guides, or new dog 101."
+    },
+    {
+      "id": 465,
+      "title": "First-Time Cat Owner Guide: 20 Essential Tips for New Owners",
+      "slug": "first-time-cat-owner-guide",
+      "url": "https://petsandpurpose.net/first-time-cat-owner-guide/",
+      "date": "2026-11-05T11:54:27",
+      "pet_type": "cat",
+      "categories": ["Blog", "Cat Blog"],
+      "subtopics_covered": [
+        "20 essential tips for new cat owners",
+        "cat adoption preparation",
+        "basic litter box intro",
+        "cat food and feeding basics",
+        "cat scratching posts",
+        "kitten proofing"
+      ],
+      "blacklist_rule": "Skip general first-time cat owner checklists, new cat essentials, or basic beginner cat advice."
+    },
+    {
+      "id": 451,
+      "title": "Pet-Friendly Home Design: 10 Amazing Ideas for a Stylish Home",
+      "slug": "pet-friendly-home-design",
+      "url": "https://petsandpurpose.net/pet-friendly-home-design/",
+      "date": "2026-11-04T16:40:00",
+      "pet_type": "both",
+      "categories": ["Blog"],
+      "subtopics_covered": [
+        "scratch-resistant flooring",
+        "washable furniture fabrics",
+        "built-in pet feeding stations",
+        "stylish pet beds",
+        "hidden litter box furniture",
+        "dog washing station in mudroom"
+      ],
+      "blacklist_rule": "Skip broad/generic pet-friendly home decor or general stylish pet home ideas."
+    },
+    {
+      "id": 433,
+      "title": "How to Build a Catio: 9 Amazing DIY Ideas for Safe, Happy Cats",
+      "slug": "how-to-build-a-catio",
+      "url": "https://petsandpurpose.net/how-to-build-a-catio/",
+      "date": "2026-10-28T12:13:26",
+      "pet_type": "cat",
+      "categories": ["Cat Blog"],
+      "subtopics_covered": [
+        "what is a catio",
+        "DIY catio construction",
+        "catio materials and wire mesh",
+        "catio cost breakdown",
+        "apartment balcony catios"
+      ],
+      "blacklist_rule": "Skip how to build a catio, DIY catio plans, or balcony catio builds."
+    }
+  ],
+  "templated_or_draft_placeholders": [
+    {
+      "title": "Why Does My Cat Bite Me Gently?",
+      "slug": "why-does-my-cat-bite-me-gently",
+      "status": "Template placeholder on home & cats-guides page (returns 404 live)",
+      "blacklist_recommendation": "Avoid gentle biting/love bites topic to prevent collision with upcoming site draft."
+    },
+    {
+      "title": "Why Is My Old Dog Panting at Night?",
+      "slug": "why-is-my-old-dog-panting-at-night",
+      "status": "Template placeholder on home, dogs-blog & dogs-guides page (returns 404 live)",
+      "blacklist_recommendation": "Avoid senior dog nighttime panting to prevent collision with upcoming site draft."
+    },
+    {
+      "title": "Dogs Need Hobbies Too",
+      "slug": "dogs-need-hobbies-too",
+      "status": "Template placeholder on dogs-guides page (returns 404 live)",
+      "blacklist_recommendation": "Avoid general dog hobbies title."
+    },
+    {
+      "title": "Busting Dog Food Myths",
+      "slug": "busting-dog-food-myths",
+      "status": "Template placeholder on dogs-guides page (returns 404 live)",
+      "blacklist_recommendation": "Avoid generic dog food myths."
+    }
+  ],
+  "blacklist_keywords": [
+    "first time dog owner",
+    "first time cat owner",
+    "new dog guide",
+    "new cat guide",
+    "pet friendly home design",
+    "stylish home pet",
+    "how to build a catio",
+    "diy catio",
+    "why does my cat bite me gently",
+    "why is my old dog panting at night"
+  ],
+  "content_gap_analysis": {
+    "cat_unserved_needs": [
+      "Cat litter box behavioral aversion, multi-cat box setups, winter cold box refusal",
+      "Cat indoor enrichment, DIY puzzle toys, sensory play, cold weather boredom",
+      "Cat behavior problems: vocalization, furniture destruction alternatives, nocturnal activity"
+    ],
+    "dog_unserved_needs": [
+      "Puppy training protocols: cold weather / winter housebreaking, nighttime crate crying, puppy biting redirection",
+      "Homemade dog treat recipes: holiday pumpkin & turkey treats, winter healthy dog snacks",
+      "Reactive dog training: leash reactivity, barrier frustration, desensitization around winter holiday guests"
+    ]
+  }
+}

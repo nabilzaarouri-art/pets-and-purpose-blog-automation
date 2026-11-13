@@ -1,15 +1,23 @@
 """
 image_handler.py
 Automated high-resolution royalty-free pet photography sourcing and WordPress Media Library uploader.
-Fetches curated royalty-free images, uploads them directly to WordPress REST API (/wp-json/wp/v2/media),
+Fetches curated royalty-free images, automatically converts and optimizes them to modern WEBP format,
+uploads them directly to WordPress REST API (/wp-json/wp/v2/media),
 sets the SEO alt text with focus keywords, and returns the media ID and live source URL.
 """
 
 import os
+import io
 import json
 import base64
 import urllib.request
 import urllib.error
+
+try:
+    from PIL import Image
+    HAS_PIL = True
+except ImportError:
+    HAS_PIL = False
 
 WP_URL = os.environ.get("WP_URL", "https://petsandpurpose.net")
 WP_USER = os.environ.get("WP_USER", "nabilzaary")
@@ -54,12 +62,38 @@ CURATED_PET_IMAGES = {
     }
 }
 
+def convert_to_webp(image_bytes, max_width=1200, quality=82):
+    """
+    Converts raw image bytes to an optimized WebP format to maximize website speed.
+    Resizes large images to max_width while maintaining aspect ratio.
+    """
+    if not HAS_PIL:
+        return image_bytes, "image/jpeg", ".jpg"
+
+    try:
+        img = Image.open(io.BytesIO(image_bytes))
+        # Handle alpha channel and modes
+        if img.mode not in ("RGB", "RGBA"):
+            img = img.convert("RGB")
+
+        # Resize large images for speed
+        if img.width > max_width:
+            new_height = int(img.height * (max_width / img.width))
+            img = img.resize((max_width, new_height), Image.Resampling.LANCZOS)
+
+        output_io = io.BytesIO()
+        img.save(output_io, format="WEBP", quality=quality, method=6)
+        webp_bytes = output_io.getvalue()
+        return webp_bytes, "image/webp", ".webp"
+    except Exception as e:
+        print(f"Notice: WebP conversion fallback due to: {e}")
+        return image_bytes, "image/jpeg", ".jpg"
+
 def upload_image_to_wordpress(image_url, slug, alt_text, caption="", suffix="featured"):
     """
-    Downloads an image from image_url and uploads it to WordPress Media Library.
+    Downloads an image from image_url, converts to WebP format, and uploads it to WordPress Media Library.
     Sets alt text and returns dict with media ID and source URL.
     """
-    filename = f"{slug}-{suffix}.jpg"
     try:
         # Step 1: Download image bytes
         req = urllib.request.Request(
@@ -67,24 +101,28 @@ def upload_image_to_wordpress(image_url, slug, alt_text, caption="", suffix="fea
             headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
         )
         with urllib.request.urlopen(req, timeout=20) as resp:
-            image_bytes = resp.read()
+            raw_bytes = resp.read()
 
-        # Step 2: Upload to WordPress /wp-json/wp/v2/media
+        # Step 2: Convert to high-speed optimized WebP
+        final_bytes, mime_type, ext = convert_to_webp(raw_bytes, max_width=1200, quality=82)
+        filename = f"{slug}-{suffix}{ext}"
+
+        # Step 3: Upload to WordPress /wp-json/wp/v2/media
         media_endpoint = f"{WP_URL}/wp-json/wp/v2/media"
         upload_headers = {
             "Authorization": AUTH_HEADER,
-            "Content-Type": "image/jpeg",
+            "Content-Type": mime_type,
             "Content-Disposition": f'attachment; filename="{filename}"',
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
         }
 
-        upload_req = urllib.request.Request(media_endpoint, data=image_bytes, headers=upload_headers)
+        upload_req = urllib.request.Request(media_endpoint, data=final_bytes, headers=upload_headers)
         with urllib.request.urlopen(upload_req, timeout=30) as upload_resp:
             media_data = json.loads(upload_resp.read().decode("utf-8"))
             media_id = media_data.get("id")
             source_url = media_data.get("source_url")
 
-        # Step 3: Set Alt Text and Caption on uploaded media
+        # Step 4: Set Alt Text and Caption on uploaded media
         update_endpoint = f"{media_endpoint}/{media_id}"
         meta_payload = {
             "alt_text": alt_text,
@@ -106,18 +144,18 @@ def upload_image_to_wordpress(image_url, slug, alt_text, caption="", suffix="fea
         except Exception:
             pass
 
-        print(f"Successfully uploaded media ID {media_id} ({filename}) -> {source_url}")
+        print(f"Successfully uploaded {mime_type} media ID {media_id} ({filename}) -> {source_url}")
         return {"id": media_id, "url": source_url, "alt": alt_text, "caption": caption}
 
     except Exception as e:
-        print(f"Notice: Media upload error ({filename}): {e}. Using direct image URL as fallback.")
+        print(f"Notice: Media upload error for {slug} ({suffix}): {e}. Using direct image URL as fallback.")
         return {"id": None, "url": image_url, "alt": alt_text, "caption": caption}
 
 def get_images_for_topic(slug, pet_type, focus_keyword, secondary_kws):
     """
-    Retrieves or uploads 2 high-res photos for the given topic:
-    - Primary: Featured Image (and Hero block)
-    - Secondary: Mid-content inline instructional image
+    Retrieves, optimizes to WebP, and uploads 2 high-res photos for the given topic:
+    - Primary: Featured Image (and Hero block) in WebP
+    - Secondary: Mid-content inline instructional image in WebP
     """
     img_config = CURATED_PET_IMAGES.get(slug)
     if not img_config:
@@ -125,7 +163,7 @@ def get_images_for_topic(slug, pet_type, focus_keyword, secondary_kws):
 
     sec_kw_str = secondary_kws[0] if secondary_kws else focus_keyword
 
-    # Primary (Featured image)
+    # Primary (Featured image in WebP)
     primary_alt = f"A healthy {pet_type} resting safely showing {focus_keyword} and {sec_kw_str}"
     primary_caption = f"Understanding {focus_keyword} with supportive home care and safe daily routines."
     primary_res = upload_image_to_wordpress(
@@ -136,7 +174,7 @@ def get_images_for_topic(slug, pet_type, focus_keyword, secondary_kws):
         suffix="featured"
     )
 
-    # Secondary (Inline body image)
+    # Secondary (Inline body image in WebP)
     sec_alt = f"Proper setup and equipment illustrating {sec_kw_str} for {pet_type} owners"
     sec_caption = f"Gentle adaptations and comfortable equipment supporting {focus_keyword}."
     secondary_res = upload_image_to_wordpress(

@@ -27,4 +27,5 @@ jobs:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY || 're_L2ie82d2_Eyw7wnqbU2Z9q7ExepSEARy6' }}
           NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL || 'nabil.zaarouri@gmail.com' }}
         run: |
+          pip install pillow
           python scripts/autonomous_daily_generator.py

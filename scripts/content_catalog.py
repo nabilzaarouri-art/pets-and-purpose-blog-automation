@@ -13,10 +13,10 @@ def build_dog_nail_trimming_content(kw="how to trim dog nails at home", secondar
         secondary_kws = ["how to cut dog nails at home", "trimming dog nails with clippers", "dog nail grinder vs clippers", "what to do if you cut dog quick"]
     if not img_assets:
         img_assets = {
-            "primary_url": "https://petsandpurpose.net/wp-content/uploads/dog-nail-trimming-tools.jpg",
+            "primary_url": "https://petsandpurpose.net/wp-content/uploads/dog-nail-trimming-tools.webp",
             "primary_alt": f"Essential tools for {kw} including bypass clippers and styptic powder",
             "primary_caption": f"Clean, sharp bypass clippers and open styptic powder ensure safe execution when learning {kw}.",
-            "secondary_url": "https://petsandpurpose.net/wp-content/uploads/dog-nail-cut-angle.jpg",
+            "secondary_url": "https://petsandpurpose.net/wp-content/uploads/dog-nail-cut-angle.webp",
             "secondary_alt": f"Proper 45-degree angle showing {kw} safely",
             "secondary_caption": f"Slicing thin 45-degree shavings prevents pinching and protects the sensitive inner quick when learning {kw}."
         }
@@ -271,10 +271,10 @@ def build_cat_scratching_furniture_content(kw="how to stop cat scratching furnit
         secondary_kws = ["stop cat scratching couch", "best scratching post for cats", "cat scratching deterrent", "how to redirect cat scratching"]
     if not img_assets:
         img_assets = {
-            "primary_url": "https://petsandpurpose.net/wp-content/uploads/sisal-post-beside-sofa.jpg",
+            "primary_url": "https://petsandpurpose.net/wp-content/uploads/sisal-post-beside-sofa.webp",
             "primary_alt": f"A sturdy tall sisal post placed beside a couch corner showing {kw}",
             "primary_caption": f"Placing a tall, heavy-duty sisal post directly beside the sofa corner provides an irresistible alternative when discovering {kw}.",
-            "secondary_url": "https://petsandpurpose.net/wp-content/uploads/cat-scratching-post-play.jpg",
+            "secondary_url": "https://petsandpurpose.net/wp-content/uploads/cat-scratching-post-play.webp",
             "secondary_alt": f"Cat using an approved sisal scratching post demonstrating {secondary_kws[3]}",
             "secondary_caption": f"Positive redirection and catnip attractants teach felines to love their designated posts."
         }
@@ -531,10 +531,10 @@ def build_dog_separation_anxiety_content(kw="how to help my dog with separation 
         secondary_kws = ["dog separation anxiety", "dog anxiety relief", "dog anxiety symptoms", "thundershirt dog anxiety", "high anxiety dog crate"]
     if not img_assets:
         img_assets = {
-            "primary_url": "https://petsandpurpose.net/wp-content/uploads/calm-dog-bed-home.jpg",
+            "primary_url": "https://petsandpurpose.net/wp-content/uploads/calm-dog-bed-home.webp",
             "primary_alt": f"A peaceful golden retriever resting on a cozy bed illustrating {kw}",
             "primary_caption": f"Creating a peaceful home environment is key to {kw} during departures.",
-            "secondary_url": "https://petsandpurpose.net/wp-content/uploads/dog-lick-mat-anxiety.jpg",
+            "secondary_url": "https://petsandpurpose.net/wp-content/uploads/dog-lick-mat-anxiety.webp",
             "secondary_alt": f"A dog licking a frozen peanut butter mat providing {secondary_kws[1]}",
             "secondary_caption": f"Licking frozen mats stimulates calming hormones and delivers proven {secondary_kws[1]}."
         }
@@ -767,10 +767,10 @@ def build_cat_shivering_winter_content(kw="why is my cat shivering", secondary_k
         secondary_kws = ["cat shivering in sleep", "cat cold weather tolerance", "why is my cat shivering and purring", "how to keep indoor cats warm in winter"]
     if not img_assets:
         img_assets = {
-            "primary_url": "https://petsandpurpose.net/wp-content/uploads/cat-curled-blanket-warm.jpg",
+            "primary_url": "https://petsandpurpose.net/wp-content/uploads/cat-curled-blanket-warm.webp",
             "primary_alt": f"A domestic cat curled in a warm fleece blanket showing {kw} solutions",
             "primary_caption": f"Providing cozy fleece bedding is essential when discovering {kw}.",
-            "secondary_url": "https://petsandpurpose.net/wp-content/uploads/cat-warm-radiator-perch.jpg",
+            "secondary_url": "https://petsandpurpose.net/wp-content/uploads/cat-warm-radiator-perch.webp",
             "secondary_alt": f"An indoor cat resting safely on a heated perch demonstrating {secondary_kws[3]}",
             "secondary_caption": f"Elevated heated perches demonstrate {secondary_kws[3]} safely during winter cold snaps."
         }

@@ -184,7 +184,7 @@ TOPIC_POOL = {
     ]
 }
 
-# Import generator content functions
+# Import generator content functions and image handler
 try:
     from scripts.content_catalog import (
         build_dog_nail_trimming_content,
@@ -194,6 +194,7 @@ try:
         build_cat_shivering_winter_content,
         build_cat_lethargic_winter_content
     )
+    from scripts.image_handler import get_images_for_topic
 except ImportError:
     from content_catalog import (
         build_dog_nail_trimming_content,
@@ -203,6 +204,7 @@ except ImportError:
         build_cat_shivering_winter_content,
         build_cat_lethargic_winter_content
     )
+    from image_handler import get_images_for_topic
 
 GENERATOR_DISPATCH = {
     "generate_dog_nail_trimming": build_dog_nail_trimming_content,
@@ -232,6 +234,9 @@ def publish_to_wordpress(post_data):
         "content": post_data["content"],
         "categories": post_data["category_ids"]
     }
+    if post_data.get("featured_media"):
+        payload["featured_media"] = post_data["featured_media"]
+
     url = f"{WP_URL}/wp-json/wp/v2/posts"
     req = urllib.request.Request(
         url,
@@ -246,13 +251,14 @@ def publish_to_wordpress(post_data):
         data = json.loads(resp.read().decode("utf-8"))
         pid = data.get("id")
 
-    # Update Rank Math meta
+    # Update Rank Math meta with primary AND secondary keywords
+    all_kws = [post_data["focus_keyword"]] + post_data.get("secondary_keywords", [])
     rm_url = f"{WP_URL}/wp-json/rankmath/v1/updateMeta"
     rm_payload = {
         "objectID": pid,
         "objectType": "post",
         "meta": {
-            "rank_math_focus_keyword": post_data["focus_keyword"],
+            "rank_math_focus_keyword": ", ".join(all_kws),
             "rank_math_title": post_data["title"],
             "rank_math_description": post_data["meta_desc"]
         }
@@ -367,12 +373,18 @@ def main():
     dog_topic = select_next_topic("dog", existing_slugs)
     cat_topic = select_next_topic("cat", existing_slugs)
 
-    # Step 3: Generate content
+    # Step 3: Fetch/upload images and generate rich content with secondary keywords
+    print(f"Sourcing media and generating content for Dog topic: {dog_topic['title']}")
+    dog_imgs = get_images_for_topic(dog_topic["slug"], "dog", dog_topic["focus_keyword"], dog_topic.get("secondary_keywords", []))
+    dog_topic["featured_media"] = dog_imgs.get("featured_media_id")
     dog_func = GENERATOR_DISPATCH[dog_topic["generator"]]
-    cat_func = GENERATOR_DISPATCH[cat_topic["generator"]]
+    dog_topic["content"] = dog_func(dog_topic["focus_keyword"], dog_topic.get("secondary_keywords", []), dog_imgs)
 
-    dog_topic["content"] = dog_func(dog_topic["focus_keyword"])
-    cat_topic["content"] = cat_func(cat_topic["focus_keyword"])
+    print(f"Sourcing media and generating content for Cat topic: {cat_topic['title']}")
+    cat_imgs = get_images_for_topic(cat_topic["slug"], "cat", cat_topic["focus_keyword"], cat_topic.get("secondary_keywords", []))
+    cat_topic["featured_media"] = cat_imgs.get("featured_media_id")
+    cat_func = GENERATOR_DISPATCH[cat_topic["generator"]]
+    cat_topic["content"] = cat_func(cat_topic["focus_keyword"], cat_topic.get("secondary_keywords", []), cat_imgs)
 
     # Step 4: Publish drafts to WordPress
     results = []

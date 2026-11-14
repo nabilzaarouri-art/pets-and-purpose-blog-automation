@@ -979,14 +979,19 @@ Take time to evaluate your cat's environment, provide warm elevated sleeping sta
 <!-- /wp:paragraph -->"""
 
 def build_senior_dog_winter_care_content(kw="senior dog care winter tips", secondary_kws=None, img_assets=None):
+    default_secs = [
+        "senior dog care",
+        "senior dog joint care",
+        "senior dog mobility solutions",
+        "winter care for older dogs",
+        "dog arthritis home remedies"
+    ]
     if not secondary_kws:
-        secondary_kws = [
-            "senior dog care",
-            "senior dog joint care",
-            "senior dog mobility solutions",
-            "winter care for older dogs",
-            "dog arthritis home remedies"
-        ]
+        secondary_kws = list(default_secs)
+    else:
+        secondary_kws = list(secondary_kws)
+        while len(secondary_kws) < 5:
+            secondary_kws.append(default_secs[len(secondary_kws)])
     if not img_assets:
         img_assets = {
             "primary_url": "https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=1200&q=80",
@@ -1289,14 +1294,19 @@ Take a moment today to inspect your dog\'s sleeping spot, lay down secure tracti
 <!-- /wp:paragraph -->"""
 
 def build_cat_lethargic_winter_content(kw="are cats more lethargic in winter", secondary_kws=None, img_assets=None):
+    default_secs = [
+        "cat winter behavior",
+        "do cats sleep more in winter",
+        "indoor cat winter depression",
+        "cat winter enrichment",
+        "feline seasonal sleep patterns"
+    ]
     if not secondary_kws:
-        secondary_kws = [
-            "cat winter behavior",
-            "do cats sleep more in winter",
-            "indoor cat winter depression",
-            "cat winter enrichment",
-            "feline seasonal sleep patterns"
-        ]
+        secondary_kws = list(default_secs)
+    else:
+        secondary_kws = list(secondary_kws)
+        while len(secondary_kws) < 5:
+            secondary_kws.append(default_secs[len(secondary_kws)])
     if not img_assets:
         img_assets = {
             "primary_url": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=1200&q=80",

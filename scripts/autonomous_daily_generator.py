@@ -174,7 +174,8 @@ TOPIC_POOL = {
                 "cat winter behavior",
                 "do cats sleep more in winter",
                 "indoor cat winter depression",
-                "cat winter enrichment"
+                "cat winter enrichment",
+                "feline seasonal sleep patterns"
             ],
             "category_ids": [17, 19],
             "meta_desc": "Find out are cats more lethargic in winter and how to spot healthy seasonal sleep vs sickness. 5 easy ways to boost indoor feline energy. Read now!",

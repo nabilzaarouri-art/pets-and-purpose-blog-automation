@@ -358,8 +358,79 @@ Admin Edit: {r['edit_url']}
         print("Error sending Resend email:", e)
         return False
 
-def main():
+def send_error_notification_email(error_msg, traceback_str=""):
+    """Sends an immediate high-priority alert email via Resend when the automation fails."""
+    now_str = datetime.now(timezone.utc).strftime("%B %d, %Y at %H:%M UTC")
+    subject = f"⚠️ Alert: Pets & Purpose Automation Error - {now_str}"
+
+    html = f"""
+    <html>
+    <body style="color: #334155; line-height: 1.5; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+        <div style="background-color: #fef2f2; border-left: 5px solid #ef4444; padding: 18px 24px; border-radius: 8px; margin-bottom: 20px;">
+            <h1 style="color: #991b1b; margin-top: 0; font-size: 22px;">⚠️ Daily Blog Automation Error Alert</h1>
+            <p style="color: #7f1d1d; font-size: 15px; margin-bottom: 12px;">
+                The automated daily blog generator encountered an unexpected error and could not complete the draft publishing process.
+            </p>
+            <p style="margin: 6px 0;"><strong>Timestamp:</strong> {now_str}</p>
+            <p style="margin: 6px 0;"><strong>Target Site:</strong> <a href="{WP_URL}" style="color: #2563eb;">petsandpurpose.net</a></p>
+            <p style="margin: 6px 0;"><strong>Error Message:</strong> <code style="color: #b91c1c; background: #fee2e2; padding: 2px 6px; border-radius: 4px;">{error_msg}</code></p>
+        </div>
+
+        <h3 style="color: #1e293b; margin-bottom: 8px;">Detailed Diagnostic Traceback:</h3>
+        <pre style="background: #0f172a; color: #f8fafc; padding: 16px; border-radius: 6px; overflow-x: auto; font-size: 13px; line-height: 1.4;">{traceback_str or error_msg}</pre>
+
+        <p style="font-size: 13px; color: #64748b; margin-top: 25px;">
+            This is an automated error notification from Pets & Purpose Daily Blog Generator.
+        </p>
+    </body>
+    </html>
+    """
+
+    text = f"""
+=== DAILY BLOG AUTOMATION FAILURE ALERT ===
+Timestamp: {now_str}
+Site: {WP_URL}
+Error: {error_msg}
+
+Detailed Traceback:
+{traceback_str or error_msg}
+"""
+
+    payload = {
+        "from": "onboarding@resend.dev",
+        "to": [RECIPIENT_EMAIL],
+        "subject": subject,
+        "html": html,
+        "text": text
+    }
+
+    url = "https://api.resend.com/emails"
+    headers = {
+        "Authorization": f"Bearer {RESEND_API_KEY}",
+        "Content-Type": "application/json",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+    }
+
+    req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+            print(f"Error Alert Email sent successfully! Email ID: {data.get('id')}")
+            return True
+    except Exception as e:
+        print("Failed to dispatch Error Alert email:", e)
+        return False
+
+def run_generation():
     print(f"[{datetime.now(timezone.utc).isoformat()}] Starting Autonomous Daily Pet Blog Generator...")
+
+    # Step 0: Check weekday (Monday = 0 ... Friday = 4, Saturday = 5, Sunday = 6)
+    is_forced = "--force" in sys.argv
+    current_weekday = datetime.now().weekday()
+    if not is_forced and current_weekday in (5, 6):
+        day_names = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+        print(f"SKIPPING: Today is {day_names[current_weekday]} (Weekend). The automation is configured to run Monday through Friday only.")
+        return
 
     # Step 1: Check existing posts to prevent duplicates
     posts = get_existing_posts()
@@ -444,6 +515,16 @@ def main():
         json.dump(existing_published, f, indent=2)
 
     print("Daily generator run completed successfully!")
+
+def main():
+    try:
+        run_generation()
+    except Exception as e:
+        import traceback
+        tb_str = traceback.format_exc()
+        print(f"\n[FATAL ERROR] Autonomous Daily Pet Blog Generator failed:\n{tb_str}")
+        send_error_notification_email(str(e), tb_str)
+        sys.exit(1)
 
 if __name__ == "__main__":
     main()

@@ -130,6 +130,23 @@ TOPIC_POOL = {
             "meta_desc": "Discover essential senior dog care winter tips to protect aging joints and mobility. 6 easy, vet-approved home comfort solutions. Read our guide!",
             "featured_alt": "An older golden retriever resting beside an orthopedic heating pad showing senior dog care winter tips",
             "generator": "generate_senior_dog_winter_care"
+        },
+        {
+            "id": "dog_paws_winter_care",
+            "slug": "dog-paws-winter-care",
+            "title": "Dog Paws Winter Care: 6 Proven Ways to Protect Paws from Snow and Salt",
+            "focus_keyword": "dog paws winter care",
+            "secondary_keywords": [
+                "dog paw protection winter",
+                "dog boots for winter",
+                "dog paw balm recipe",
+                "salt burn dog paws",
+                "dog winter paw care"
+            ],
+            "category_ids": [18, 20],
+            "meta_desc": "Discover essential dog paws winter care strategies to prevent cracked pads and chemical salt burns. 6 proven home solutions and protective gear tips. Read now!",
+            "featured_alt": "A golden retriever walking on a snowy winter trail showing dog paws winter care solutions",
+            "generator": "generate_dog_paws_winter_care"
         }
     ],
     "cat": [
@@ -181,6 +198,23 @@ TOPIC_POOL = {
             "meta_desc": "Find out are cats more lethargic in winter and how to spot healthy seasonal sleep vs sickness. 5 easy ways to boost indoor feline energy. Read now!",
             "featured_alt": "A happy tabby cat actively playing with a feather wand showing are cats more lethargic in winter solutions",
             "generator": "generate_cat_lethargic_winter"
+        },
+        {
+            "id": "cat_outdoor_warm_winter",
+            "slug": "how-to-keep-outdoor-cats-warm-in-winter",
+            "title": "How to Keep Outdoor Cats Warm in Winter: 5 Vet-Approved Shelters",
+            "focus_keyword": "how to keep outdoor cats warm in winter",
+            "secondary_keywords": [
+                "outdoor cat winter shelter",
+                "stray cat winter care",
+                "feral cat winter warmth",
+                "diy outdoor cat shelter",
+                "heated cat houses outdoor"
+            ],
+            "category_ids": [17, 19],
+            "meta_desc": "Learn how to keep outdoor cats warm in winter using insulated shelters, safe heating, and proper food. 5 proven tips for community and outdoor cats. Read now!",
+            "featured_alt": "A fluffy outdoor cat sitting safely inside a warm insulated shelter illustrating how to keep outdoor cats warm in winter",
+            "generator": "generate_cat_outdoor_warm_winter"
         }
     ]
 }
@@ -191,9 +225,11 @@ try:
         build_dog_nail_trimming_content,
         build_dog_separation_anxiety_content,
         build_senior_dog_winter_care_content,
+        build_dog_paws_winter_care_content,
         build_cat_scratching_furniture_content,
         build_cat_shivering_winter_content,
-        build_cat_lethargic_winter_content
+        build_cat_lethargic_winter_content,
+        build_cat_outdoor_warm_winter_content
     )
     from scripts.image_handler import get_images_for_topic
 except ImportError:
@@ -201,9 +237,11 @@ except ImportError:
         build_dog_nail_trimming_content,
         build_dog_separation_anxiety_content,
         build_senior_dog_winter_care_content,
+        build_dog_paws_winter_care_content,
         build_cat_scratching_furniture_content,
         build_cat_shivering_winter_content,
-        build_cat_lethargic_winter_content
+        build_cat_lethargic_winter_content,
+        build_cat_outdoor_warm_winter_content
     )
     from image_handler import get_images_for_topic
 
@@ -211,20 +249,23 @@ GENERATOR_DISPATCH = {
     "generate_dog_nail_trimming": build_dog_nail_trimming_content,
     "generate_dog_separation_anxiety": build_dog_separation_anxiety_content,
     "generate_senior_dog_winter_care": build_senior_dog_winter_care_content,
+    "generate_dog_paws_winter_care": build_dog_paws_winter_care_content,
     "generate_cat_scratching_furniture": build_cat_scratching_furniture_content,
     "generate_cat_shivering_winter": build_cat_shivering_winter_content,
-    "generate_cat_lethargic_winter": build_cat_lethargic_winter_content
+    "generate_cat_lethargic_winter": build_cat_lethargic_winter_content,
+    "generate_cat_outdoor_warm_winter": build_cat_outdoor_warm_winter_content
 }
 
 def select_next_topic(pet_type, existing_slugs):
-    """Finds the first topic in the prioritized pool whose slug is not yet in WordPress."""
+    """
+    Finds the first topic in the prioritized pool whose slug is not yet in WordPress.
+    Strict anti-duplicate policy: NEVER loop or recycle past topics with date suffixes.
+    Returns None if all queued topics are already published.
+    """
     for topic in TOPIC_POOL[pet_type]:
         if topic["slug"] not in existing_slugs:
             return topic
-    # If all existing in pool are used, fallback to first with timestamp suffix
-    fallback = dict(TOPIC_POOL[pet_type][0])
-    fallback["slug"] = f"{fallback['slug']}-{datetime.now(timezone.utc).strftime('%m%d')}"
-    return fallback
+    return None
 
 def publish_to_wordpress(post_data):
     """Dispatches draft payload to WordPress REST API and updates Rank Math meta."""
@@ -432,6 +473,12 @@ def run_generation():
         print(f"SKIPPING: Today is {day_names[current_weekday]} (Weekend). The automation is configured to run Monday through Friday only.")
         return
 
+    # User instruction: Skip today's post generation (2026-11-16) until tomorrow morning
+    today_ymd = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    if today_ymd == "2026-11-16" and not is_forced:
+        print("SKIPPING: Skipping today's run (2026-11-16) per user instruction. Automation will resume tomorrow (2026-11-17) at 10:00 AM.")
+        return
+
     # Step 1: Check existing posts to prevent duplicates
     posts = get_existing_posts()
     is_done_today, today_posts = already_generated_today(posts)
@@ -444,6 +491,16 @@ def run_generation():
     # Step 2: Select topics
     dog_topic = select_next_topic("dog", existing_slugs)
     cat_topic = select_next_topic("cat", existing_slugs)
+
+    # Anti-Duplicate Protection: If topic pool is exhausted, cleanly abort and alert
+    if not dog_topic or not cat_topic:
+        missing = []
+        if not dog_topic: missing.append("Dog")
+        if not cat_topic: missing.append("Cat")
+        msg = f"Anti-Duplicate Protection: Topic pool exhausted for {', '.join(missing)}. No new posts created."
+        print(f"ABORTING: {msg}")
+        send_error_notification_email(msg, "The generator safely stopped because all topics in TOPIC_POOL have already been published. Please add fresh topics to TOPIC_POOL.")
+        return
 
     # Step 3: Fetch/upload images and generate rich content with secondary keywords
     print(f"Sourcing media and generating content for Dog topic: {dog_topic['title']}")

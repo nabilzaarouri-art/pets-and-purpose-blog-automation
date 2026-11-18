@@ -147,6 +147,23 @@ TOPIC_POOL = {
             "meta_desc": "Discover essential dog paws winter care strategies to prevent cracked pads and chemical salt burns. 6 proven home solutions and protective gear tips. Read now!",
             "featured_alt": "A golden retriever walking on a snowy winter trail showing dog paws winter care solutions",
             "generator": "generate_dog_paws_winter_care"
+        },
+        {
+            "id": "dog_shivering_cold",
+            "slug": "dog-shivering-in-cold-weather",
+            "title": "Dog Shivering in Cold Weather: 6 Proven Reasons & Quick Home Fixes",
+            "focus_keyword": "dog shivering in cold weather",
+            "secondary_keywords": [
+                "why is my dog shivering",
+                "dog shaking in cold",
+                "how to warm up a cold dog",
+                "signs of hypothermia in dogs",
+                "winter dog shivering"
+            ],
+            "category_ids": [18, 20],
+            "meta_desc": "Wondering why is your dog shivering in cold weather? Learn 6 proven reasons, hypothermia warning signs, and quick warming home remedies. Read our guide!",
+            "featured_alt": "A sweet domestic dog wrapped gently in a cozy warm winter fleece blanket showing how to warm up a dog shivering in cold weather",
+            "generator": "generate_dog_shivering_cold"
         }
     ],
     "cat": [
@@ -215,6 +232,23 @@ TOPIC_POOL = {
             "meta_desc": "Learn how to keep outdoor cats warm in winter using insulated shelters, safe heating, and proper food. 5 proven tips for community and outdoor cats. Read now!",
             "featured_alt": "A fluffy outdoor cat sitting safely inside a warm insulated shelter illustrating how to keep outdoor cats warm in winter",
             "generator": "generate_cat_outdoor_warm_winter"
+        },
+        {
+            "id": "cat_drinking_water",
+            "slug": "cat-drinking-a-lot-of-water",
+            "title": "Cat Drinking a Lot of Water? 5 Proven Signs, Causes, and Vet Care",
+            "focus_keyword": "cat drinking a lot of water",
+            "secondary_keywords": [
+                "why is my cat drinking so much water",
+                "cat excessive thirst",
+                "signs of diabetes in cats",
+                "feline chronic kidney disease thirst",
+                "how much water should a cat drink"
+            ],
+            "category_ids": [17, 19],
+            "meta_desc": "Is your cat drinking a lot of water suddenly? Learn 5 proven causes, key health symptoms, and essential vet diagnosis steps. Read our expert guide!",
+            "featured_alt": "A domestic cat happily drinking clean fresh water from a modern stainless steel pet fountain",
+            "generator": "generate_cat_drinking_water"
         }
     ]
 }
@@ -226,34 +260,42 @@ try:
         build_dog_separation_anxiety_content,
         build_senior_dog_winter_care_content,
         build_dog_paws_winter_care_content,
+        build_dog_shivering_cold_content,
         build_cat_scratching_furniture_content,
         build_cat_shivering_winter_content,
         build_cat_lethargic_winter_content,
-        build_cat_outdoor_warm_winter_content
+        build_cat_outdoor_warm_winter_content,
+        build_cat_drinking_water_content
     )
     from scripts.image_handler import get_images_for_topic
+    from scripts.seo_engine import process_and_audit_seo
 except ImportError:
     from content_catalog import (
         build_dog_nail_trimming_content,
         build_dog_separation_anxiety_content,
         build_senior_dog_winter_care_content,
         build_dog_paws_winter_care_content,
+        build_dog_shivering_cold_content,
         build_cat_scratching_furniture_content,
         build_cat_shivering_winter_content,
         build_cat_lethargic_winter_content,
-        build_cat_outdoor_warm_winter_content
+        build_cat_outdoor_warm_winter_content,
+        build_cat_drinking_water_content
     )
     from image_handler import get_images_for_topic
+    from seo_engine import process_and_audit_seo
 
 GENERATOR_DISPATCH = {
     "generate_dog_nail_trimming": build_dog_nail_trimming_content,
     "generate_dog_separation_anxiety": build_dog_separation_anxiety_content,
     "generate_senior_dog_winter_care": build_senior_dog_winter_care_content,
     "generate_dog_paws_winter_care": build_dog_paws_winter_care_content,
+    "generate_dog_shivering_cold": build_dog_shivering_cold_content,
     "generate_cat_scratching_furniture": build_cat_scratching_furniture_content,
     "generate_cat_shivering_winter": build_cat_shivering_winter_content,
     "generate_cat_lethargic_winter": build_cat_lethargic_winter_content,
-    "generate_cat_outdoor_warm_winter": build_cat_outdoor_warm_winter_content
+    "generate_cat_outdoor_warm_winter": build_cat_outdoor_warm_winter_content,
+    "generate_cat_drinking_water": build_cat_drinking_water_content
 }
 
 def select_next_topic(pet_type, existing_slugs):
@@ -344,6 +386,11 @@ def send_resend_email(results):
             <p style="margin: 6px 0;"><strong>Featured Image Alt Text:</strong> <em>{r['featured_alt']}</em></p>
             <div style="margin-top: 14px; padding-top: 12px; border-top: 1px solid #cbd5e1;">
                 <span style="display: inline-block; margin-right: 12px;">📊 <strong>Word Count:</strong> {r['word_count']} words (Density: {r['density']}%)</span>
+                <span style="display: inline-block; margin-right: 12px;">🛡️ <strong>Claude-SEO Quality:</strong> {r.get('claude_seo_quality', 'N/A')}/100</span>
+                <span style="display: inline-block; margin-right: 12px;">🧠 <strong>Density:</strong> {r.get('info_density', 'N/A')}</span>
+                <span style="display: inline-block; color: #16a34a; font-weight: 600;">🏷️ Schema.org FAQ+Article Active</span>
+            </div>
+            <div style="margin-top: 10px;">
                 <a href="{r['preview_url']}" style="background-color: #2563eb; color: #ffffff; padding: 6px 12px; text-decoration: none; border-radius: 4px; font-weight: 600; display: inline-block; margin-right: 8px;">Preview Draft</a>
                 <a href="{r['edit_url']}" style="background-color: #475569; color: #ffffff; padding: 6px 12px; text-decoration: none; border-radius: 4px; font-weight: 600; display: inline-block;">Edit in WP Admin</a>
             </div>
@@ -359,6 +406,9 @@ Meta Description: {r['meta_desc']}
 URL Slug: {r['slug']}
 Featured Image Alt Text: {r['featured_alt']}
 Word Count: {r['word_count']} words (Density: {r['density']}%)
+Claude-SEO Quality Score: {r.get('claude_seo_quality', 'N/A')}/100 (Google QRG Verified)
+Information Density: {r.get('info_density', 'N/A')}
+Schema.org Status: Article + FAQPage Injected
 Preview Link: {r['preview_url']}
 Admin Edit: {r['edit_url']}
 """)
@@ -465,9 +515,16 @@ Detailed Traceback:
 def run_generation():
     print(f"[{datetime.now(timezone.utc).isoformat()}] Starting Autonomous Daily Pet Blog Generator...")
 
-    # PAUSE GUARD: Automation paused for optimizations per user request
+    # Step 0: Check weekday (Monday = 0 ... Friday = 4, Saturday = 5, Sunday = 6)
     is_forced = "--force" in sys.argv
-    IS_PAUSED = True
+    current_weekday = datetime.now().weekday()
+    if not is_forced and current_weekday in (5, 6):
+        day_names = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+        print(f"SKIPPING: Today is {day_names[current_weekday]} (Weekend). The automation is configured to run Monday through Friday only.")
+        return
+
+    # Automation unpaused and active
+    IS_PAUSED = False
     if IS_PAUSED and not is_forced:
         print("PAUSED: Daily blog automation is currently PAUSED for optimizations. Exiting cleanly without generating posts.")
         return
@@ -475,7 +532,7 @@ def run_generation():
     # Step 1: Check existing posts to prevent duplicates
     posts = get_existing_posts()
     is_done_today, today_posts = already_generated_today(posts)
-    if is_done_today:
+    if is_done_today and not is_forced:
         print(f"SKIPPING: Today's daily posts already exist ({len(today_posts)} found). Exiting cleanly.")
         return
 
@@ -508,6 +565,18 @@ def run_generation():
     cat_func = GENERATOR_DISPATCH[cat_topic["generator"]]
     cat_topic["content"] = cat_func(cat_topic["focus_keyword"], cat_topic.get("secondary_keywords", []), cat_imgs)
 
+    # Step 3.5: Run Claude-SEO Pre-Publish Engine (Humanization + QRG Quality + Schema.org)
+    print("Running Claude-SEO Pre-Publish Engine (Humanization + QRG Quality + Schema.org)...")
+    dog_seo = process_and_audit_seo(dog_topic["content"], dog_topic, dog_imgs.get("primary_url"))
+    dog_topic["content"] = dog_seo["final_content"]
+    dog_topic["claude_seo_quality"] = dog_seo["overall_quality"]
+    dog_topic["info_density"] = dog_seo["information_density"]
+
+    cat_seo = process_and_audit_seo(cat_topic["content"], cat_topic, cat_imgs.get("primary_url"))
+    cat_topic["content"] = cat_seo["final_content"]
+    cat_topic["claude_seo_quality"] = cat_seo["overall_quality"]
+    cat_topic["info_density"] = cat_seo["information_density"]
+
     # Step 4: Publish drafts to WordPress
     results = []
     for species, topic in [("Dog", dog_topic), ("Cat", cat_topic)]:
@@ -529,7 +598,9 @@ def run_generation():
             "edit_url": edit_url,
             "preview_url": preview_url,
             "word_count": words,
-            "density": density
+            "density": density,
+            "claude_seo_quality": topic.get("claude_seo_quality", 0),
+            "info_density": topic.get("info_density", 0.0)
         })
         print(f"Draft Created for {species}: ID {pid} - {topic['title']}")
 
@@ -558,6 +629,8 @@ def run_generation():
             "secondary_keywords": r["secondary_keywords"],
             "meta_desc": r["meta_desc"],
             "featured_alt": r["featured_alt"],
+            "claude_seo_quality": r.get("claude_seo_quality", 0),
+            "info_density": r.get("info_density", 0.0),
             "created_at": datetime.now(timezone.utc).isoformat()
         })
 

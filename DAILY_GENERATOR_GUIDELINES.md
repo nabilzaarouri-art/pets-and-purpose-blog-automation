@@ -19,3 +19,5 @@ Featured Image Alt Text:
 4. **Meta Description**: 140–158 characters, front-loading the keyword/solution and ending with an actionable call-to-action (CTA).
 5. **URL Slug**: Clean, lowercase, hyphenated URL matching the focus keyword.
 6. **Featured Image Alt Text**: Natural, descriptive alt text containing the focus keyword without keyword stuffing.
+7. **Claude-SEO Humanizer Gate**: All drafts must pass through `content_humanizer.py` to eliminate AI cliché patterns (`delve`, `tapestry`, `in the ever-evolving landscape`, `testament to`, `beacon`, `game-changer`, etc.) and strip invisible zero-width Unicode watermarks.
+8. **GEO Passage Structuring**: Under each major heading, provide a direct answer block (< 50 words) to optimize for Google AI Overviews and answer engine citability.

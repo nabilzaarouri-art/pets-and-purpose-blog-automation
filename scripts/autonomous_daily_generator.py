@@ -465,18 +465,11 @@ Detailed Traceback:
 def run_generation():
     print(f"[{datetime.now(timezone.utc).isoformat()}] Starting Autonomous Daily Pet Blog Generator...")
 
-    # Step 0: Check weekday (Monday = 0 ... Friday = 4, Saturday = 5, Sunday = 6)
+    # PAUSE GUARD: Automation paused for optimizations per user request
     is_forced = "--force" in sys.argv
-    current_weekday = datetime.now().weekday()
-    if not is_forced and current_weekday in (5, 6):
-        day_names = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
-        print(f"SKIPPING: Today is {day_names[current_weekday]} (Weekend). The automation is configured to run Monday through Friday only.")
-        return
-
-    # User instruction: Skip today's post generation (2026-11-16) until tomorrow morning
-    today_ymd = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    if today_ymd == "2026-11-16" and not is_forced:
-        print("SKIPPING: Skipping today's run (2026-11-16) per user instruction. Automation will resume tomorrow (2026-11-17) at 10:00 AM.")
+    IS_PAUSED = True
+    if IS_PAUSED and not is_forced:
+        print("PAUSED: Daily blog automation is currently PAUSED for optimizations. Exiting cleanly without generating posts.")
         return
 
     # Step 1: Check existing posts to prevent duplicates

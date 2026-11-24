@@ -523,10 +523,10 @@ def run_generation():
         print(f"SKIPPING: Today is {day_names[current_weekday]} (Weekend). The automation is configured to run Monday through Friday only.")
         return
 
-    # Automation unpaused and active
-    IS_PAUSED = False
+    # Automation pause switch
+    IS_PAUSED = True
     if IS_PAUSED and not is_forced:
-        print("PAUSED: Daily blog automation is currently PAUSED for optimizations. Exiting cleanly without generating posts.")
+        print("PAUSED: Daily blog automation is currently PAUSED by user request. Exiting cleanly without generating posts.")
         return
 
     # Step 1: Check existing posts to prevent duplicates
